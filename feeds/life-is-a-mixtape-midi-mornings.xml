@@ -11,6 +11,19 @@
     <language>en-US</language>
     <item>
       <title>Life is a Mixtape / MIDI Mornings</title>
+      <link>https://vault.wrir.org/shows/202611200600.LifeisaMixtapeMIDIMornings.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202611200600.LifeisaMixtapeMIDIMornings.mp3"
+        length="172589277"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 20 Nov 2026 06:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/life-is-a-mixtape-midi-mornings/202611200600</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/IMG_0028-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Life is a Mixtape / MIDI Mornings</title>
       <link>https://vault.wrir.org/shows/202611130600.LifeisaMixtapeMIDIMornings.mp3</link>
       <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
       <enclosure url="https://vault.wrir.org/shows/202611130600.LifeisaMixtapeMIDIMornings.mp3"
@@ -18,19 +31,6 @@
         type="audio/mpeg"/>
       <pubDate>Fri, 13 Nov 2026 06:00:00 -0500</pubDate>
       <guid isPermaLink="false">https://www.wrir.org/show/life-is-a-mixtape-midi-mornings/202611130600</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/IMG_0028-150x150.jpg"/>
-    </item>
-    <item>
-      <title>Life is a Mixtape / MIDI Mornings</title>
-      <link>https://vault.wrir.org/shows/202611060600.LifeisaMixtapeMIDIMornings.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202611060600.LifeisaMixtapeMIDIMornings.mp3"
-        length="172595401"
-        type="audio/mpeg"/>
-      <pubDate>Fri, 06 Nov 2026 06:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/life-is-a-mixtape-midi-mornings/202611060600</guid>
       <itunes:author>WRIR-LP</itunes:author>
       <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
       <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/IMG_0028-150x150.jpg"/>

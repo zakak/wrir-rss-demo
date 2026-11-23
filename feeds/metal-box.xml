@@ -11,6 +11,18 @@
     <language>en-US</language>
     <item>
       <title>Metal Box</title>
+      <link>https://vault.wrir.org/shows/202611170100.MetalBox.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202611170100.MetalBox.mp3"
+        length="172602397"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 17 Nov 2026 01:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/metal-box/202611170100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Metal Box</title>
       <link>https://vault.wrir.org/shows/202611100100.MetalBox.mp3</link>
       <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
       <enclosure url="https://vault.wrir.org/shows/202611100100.MetalBox.mp3"
@@ -18,18 +30,6 @@
         type="audio/mpeg"/>
       <pubDate>Tue, 10 Nov 2026 01:00:00 -0500</pubDate>
       <guid isPermaLink="false">https://www.wrir.org/show/metal-box/202611100100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Metal Box</title>
-      <link>https://vault.wrir.org/shows/202611030100.MetalBox.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202611030100.MetalBox.mp3"
-        length="172602193"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 03 Nov 2026 01:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/metal-box/202611030100</guid>
       <itunes:author>WRIR-LP</itunes:author>
       <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
     </item>

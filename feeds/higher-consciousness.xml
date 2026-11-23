@@ -11,6 +11,18 @@
     <language>en-US</language>
     <item>
       <title>Higher Consciousness</title>
+      <link>https://vault.wrir.org/shows/202611191500.HigherConsciousness.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202611191500.HigherConsciousness.mp3"
+        length="172602137"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 19 Nov 2026 15:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/higher-consciousness/202611191500</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Higher Consciousness</title>
       <link>https://vault.wrir.org/shows/202611121500.HigherConsciousness.mp3</link>
       <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
       <enclosure url="https://vault.wrir.org/shows/202611121500.HigherConsciousness.mp3"
@@ -18,18 +30,6 @@
         type="audio/mpeg"/>
       <pubDate>Thu, 12 Nov 2026 15:00:00 -0500</pubDate>
       <guid isPermaLink="false">https://www.wrir.org/show/higher-consciousness/202611121500</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Higher Consciousness</title>
-      <link>https://vault.wrir.org/shows/202611051500.HigherConsciousness.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202611051500.HigherConsciousness.mp3"
-        length="172604805"
-        type="audio/mpeg"/>
-      <pubDate>Thu, 05 Nov 2026 15:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/higher-consciousness/202611051500</guid>
       <itunes:author>WRIR-LP</itunes:author>
       <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
     </item>

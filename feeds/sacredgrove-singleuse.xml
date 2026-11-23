@@ -11,6 +11,18 @@
     <language>en-US</language>
     <item>
       <title>Sacred Grove (1st &amp;amp; 3rd) / Single Use (2nd &amp;amp; 4th)</title>
+      <link>https://vault.wrir.org/shows/202611171500.SacredGrove1st3rdSingleUse2nd4th.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202611171500.SacredGrove1st3rdSingleUse2nd4th.mp3"
+        length="172603663"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 17 Nov 2026 15:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/sacredgrove-singleuse/202611171500</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Sacred Grove (1st &amp;amp; 3rd) / Single Use (2nd &amp;amp; 4th)</title>
       <link>https://vault.wrir.org/shows/202611101500.SacredGrove1st3rdSingleUse2nd4th.mp3</link>
       <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
       <enclosure url="https://vault.wrir.org/shows/202611101500.SacredGrove1st3rdSingleUse2nd4th.mp3"
@@ -18,18 +30,6 @@
         type="audio/mpeg"/>
       <pubDate>Tue, 10 Nov 2026 15:00:00 -0500</pubDate>
       <guid isPermaLink="false">https://www.wrir.org/show/sacredgrove-singleuse/202611101500</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Sacred Grove (1st &amp;amp; 3rd) / Single Use (2nd &amp;amp; 4th)</title>
-      <link>https://vault.wrir.org/shows/202611031500.SacredGrove1st3rdSingleUse2nd4th.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202611031500.SacredGrove1st3rdSingleUse2nd4th.mp3"
-        length="172604791"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 03 Nov 2026 15:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/sacredgrove-singleuse/202611031500</guid>
       <itunes:author>WRIR-LP</itunes:author>
       <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
     </item>

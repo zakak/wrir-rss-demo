@@ -11,6 +11,18 @@
     <language>en-US</language>
     <item>
       <title>Richmond Counterculture / Shockoe Sessions</title>
+      <link>https://vault.wrir.org/shows/202611161500.RichmondCountercultureShockoeSessions.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202611161500.RichmondCountercultureShockoeSessions.mp3"
+        length="172606429"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 16 Nov 2026 15:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/richmond-counterculture/202611161500</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Richmond Counterculture / Shockoe Sessions</title>
       <link>https://vault.wrir.org/shows/202611091500.RichmondCountercultureShockoeSessions.mp3</link>
       <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
       <enclosure url="https://vault.wrir.org/shows/202611091500.RichmondCountercultureShockoeSessions.mp3"
@@ -18,18 +30,6 @@
         type="audio/mpeg"/>
       <pubDate>Mon, 09 Nov 2026 15:00:00 -0500</pubDate>
       <guid isPermaLink="false">https://www.wrir.org/show/richmond-counterculture/202611091500</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Richmond Counterculture / Shockoe Sessions</title>
-      <link>https://vault.wrir.org/shows/202611021500.RichmondCountercultureShockoeSessions.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202611021500.RichmondCountercultureShockoeSessions.mp3"
-        length="172603623"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 02 Nov 2026 15:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/richmond-counterculture/202611021500</guid>
       <itunes:author>WRIR-LP</itunes:author>
       <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
     </item>

@@ -11,6 +11,19 @@
     <language>en-US</language>
     <item>
       <title>Best in Blues</title>
+      <link>https://vault.wrir.org/shows/202611161300.BestinBlues.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202611161300.BestinBlues.mp3"
+        length="172602209"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 16 Nov 2026 13:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/the-best-in-blues/202611161300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2026/11/Best-in-Blues-modern-logo-100x54.jpg"/>
+    </item>
+    <item>
+      <title>Best in Blues</title>
       <link>https://vault.wrir.org/shows/202611091300.BestinBlues.mp3</link>
       <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
       <enclosure url="https://vault.wrir.org/shows/202611091300.BestinBlues.mp3"
@@ -21,18 +34,6 @@
       <itunes:author>WRIR-LP</itunes:author>
       <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
       <itunes:image href="https://www.wrir.org/wp-content/uploads/2026/11/Best-in-Blues-modern-logo-100x54.jpg"/>
-    </item>
-    <item>
-      <title>The Best in Blues</title>
-      <link>https://vault.wrir.org/shows/202611021300.TheBestinBlues.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202611021300.TheBestinBlues.mp3"
-        length="172604855"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 02 Nov 2026 13:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/the-best-in-blues/202611021300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
     </item>
     <itunes:category text="Music"/>
     <itunes:image href="https://www.wrir.org/wp-content/uploads/2026/11/Best-in-Blues-modern-logo-100x54.jpg"/>
