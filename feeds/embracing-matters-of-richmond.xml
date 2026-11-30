@@ -11,6 +11,18 @@
     <language>en-US</language>
     <item>
       <title>Embrace Matters of Richmond</title>
+      <link>https://vault.wrir.org/shows/202611261000.EmbraceMattersofRichmond.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202611261000.EmbraceMattersofRichmond.mp3"
+        length="86331601"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 26 Nov 2026 10:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/embracing-matters-of-richmond/202611261000</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Embrace Matters of Richmond</title>
       <link>https://vault.wrir.org/shows/202611191000.EmbraceMattersofRichmond.mp3</link>
       <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
       <enclosure url="https://vault.wrir.org/shows/202611191000.EmbraceMattersofRichmond.mp3"
@@ -18,18 +30,6 @@
         type="audio/mpeg"/>
       <pubDate>Thu, 19 Nov 2026 10:00:00 -0500</pubDate>
       <guid isPermaLink="false">https://www.wrir.org/show/embracing-matters-of-richmond/202611191000</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Embrace Matters of Richmond</title>
-      <link>https://vault.wrir.org/shows/202611121000.EmbraceMattersofRichmond.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202611121000.EmbraceMattersofRichmond.mp3"
-        length="86332905"
-        type="audio/mpeg"/>
-      <pubDate>Thu, 12 Nov 2026 10:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/embracing-matters-of-richmond/202611121000</guid>
       <itunes:author>WRIR-LP</itunes:author>
       <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
     </item>

@@ -11,6 +11,19 @@
     <language>en-US</language>
     <item>
       <title>Hip-Hop for the Rest of Us</title>
+      <link>https://vault.wrir.org/shows/202611290100.HipHopfortheRestofUs.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202611290100.HipHopfortheRestofUs.mp3"
+        length="172602419"
+        type="audio/mpeg"/>
+      <pubDate>Sun, 29 Nov 2026 01:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/hip-hop-for-the-rest-of-us/202611290100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/blaq-0x70.jpg"/>
+    </item>
+    <item>
+      <title>Hip-Hop for the Rest of Us</title>
       <link>https://vault.wrir.org/shows/202611220100.HipHopfortheRestofUs.mp3</link>
       <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
       <enclosure url="https://vault.wrir.org/shows/202611220100.HipHopfortheRestofUs.mp3"
@@ -31,19 +44,6 @@
         type="audio/mpeg"/>
       <pubDate>Sun, 15 Nov 2026 01:00:00 -0500</pubDate>
       <guid isPermaLink="false">https://www.wrir.org/show/hip-hop-for-the-rest-of-us/202611150100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/blaq-0x70.jpg"/>
-    </item>
-    <item>
-      <title>Hip-Hop for the Rest of Us</title>
-      <link>https://vault.wrir.org/shows/202611080100.HipHopfortheRestofUs.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202611080100.HipHopfortheRestofUs.mp3"
-        length="172602399"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 08 Nov 2026 01:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/hip-hop-for-the-rest-of-us/202611080100</guid>
       <itunes:author>WRIR-LP</itunes:author>
       <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
       <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/blaq-0x70.jpg"/>

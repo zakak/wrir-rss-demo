@@ -11,6 +11,18 @@
     <language>en-US</language>
     <item>
       <title>Dawn Chorus</title>
+      <link>https://vault.wrir.org/shows/202611300400.DawnChorus.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202611300400.DawnChorus.mp3"
+        length="172579867"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 30 Nov 2026 04:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/dawn-chorus/202611300400</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Dawn Chorus</title>
       <link>https://vault.wrir.org/shows/202611230400.DawnChorus.mp3</link>
       <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
       <enclosure url="https://vault.wrir.org/shows/202611230400.DawnChorus.mp3"
@@ -30,18 +42,6 @@
         type="audio/mpeg"/>
       <pubDate>Mon, 16 Nov 2026 04:00:00 -0500</pubDate>
       <guid isPermaLink="false">https://www.wrir.org/show/dawn-chorus/202611160400</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Dawn Chorus</title>
-      <link>https://vault.wrir.org/shows/202611090400.DawnChorus.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202611090400.DawnChorus.mp3"
-        length="172581383"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 09 Nov 2026 04:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/dawn-chorus/202611090400</guid>
       <itunes:author>WRIR-LP</itunes:author>
       <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
     </item>

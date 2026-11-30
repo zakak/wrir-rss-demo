@@ -11,6 +11,32 @@
     <language>en-US</language>
     <item>
       <title>FREQUENCY</title>
+      <link>https://vault.wrir.org/shows/202611282100.FREQUENCY.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202611282100.FREQUENCY.mp3"
+        length="172606147"
+        type="audio/mpeg"/>
+      <pubDate>Sat, 28 Nov 2026 21:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/frequency/202611282100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/Frequency_Promo_bw-150x150.png"/>
+    </item>
+    <item>
+      <title>FREQUENCY</title>
+      <link>https://vault.wrir.org/shows/202611250100.FREQUENCY.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202611250100.FREQUENCY.mp3"
+        length="172578159"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 25 Nov 2026 01:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/frequency/202611250100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/Frequency_Promo_bw-150x150.png"/>
+    </item>
+    <item>
+      <title>FREQUENCY</title>
       <link>https://vault.wrir.org/shows/202611212100.FREQUENCY.mp3</link>
       <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
       <enclosure url="https://vault.wrir.org/shows/202611212100.FREQUENCY.mp3"
@@ -31,32 +57,6 @@
         type="audio/mpeg"/>
       <pubDate>Wed, 18 Nov 2026 01:00:00 -0500</pubDate>
       <guid isPermaLink="false">https://www.wrir.org/show/frequency/202611180100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/Frequency_Promo_bw-150x150.png"/>
-    </item>
-    <item>
-      <title>FREQUENCY</title>
-      <link>https://vault.wrir.org/shows/202611142100.FREQUENCY.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202611142100.FREQUENCY.mp3"
-        length="172603359"
-        type="audio/mpeg"/>
-      <pubDate>Sat, 14 Nov 2026 21:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/frequency/202611142100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/Frequency_Promo_bw-150x150.png"/>
-    </item>
-    <item>
-      <title>FREQUENCY</title>
-      <link>https://vault.wrir.org/shows/202611110100.FREQUENCY.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202611110100.FREQUENCY.mp3"
-        length="172606473"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 11 Nov 2026 01:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/frequency/202611110100</guid>
       <itunes:author>WRIR-LP</itunes:author>
       <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
       <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/Frequency_Promo_bw-150x150.png"/>
