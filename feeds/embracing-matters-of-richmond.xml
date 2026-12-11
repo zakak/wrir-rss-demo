@@ -11,6 +11,18 @@
     <language>en-US</language>
     <item>
       <title>Embrace Matters of Richmond</title>
+      <link>https://vault.wrir.org/shows/202612101000.EmbraceMattersofRichmond.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612101000.EmbraceMattersofRichmond.mp3"
+        length="84257193"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 10 Dec 2026 10:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/embracing-matters-of-richmond/202612101000</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Embrace Matters of Richmond</title>
       <link>https://vault.wrir.org/shows/202612031000.EmbraceMattersofRichmond.mp3</link>
       <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
       <enclosure url="https://vault.wrir.org/shows/202612031000.EmbraceMattersofRichmond.mp3"
