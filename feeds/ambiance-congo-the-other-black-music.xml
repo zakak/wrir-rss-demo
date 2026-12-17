@@ -11,6 +11,18 @@
     <language>en-US</language>
     <item>
       <title>The Motherland Influence / The Other Black Music</title>
+      <link>https://vault.wrir.org/shows/202612131500.TheMotherlandInfluenceTheOtherBlackMusic.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612131500.TheMotherlandInfluenceTheOtherBlackMusic.mp3"
+        length="172605041"
+        type="audio/mpeg"/>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/ambiance-congo-the-other-black-music/202612131500</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>The Motherland Influence / The Other Black Music</title>
       <link>https://vault.wrir.org/shows/202612061500.TheMotherlandInfluenceTheOtherBlackMusic.mp3</link>
       <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
       <enclosure url="https://vault.wrir.org/shows/202612061500.TheMotherlandInfluenceTheOtherBlackMusic.mp3"
@@ -18,18 +30,6 @@
         type="audio/mpeg"/>
       <pubDate>Sun, 06 Dec 2026 15:00:00 -0500</pubDate>
       <guid isPermaLink="false">https://www.wrir.org/show/ambiance-congo-the-other-black-music/202612061500</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>The Motherland Influence / The Other Black Music</title>
-      <link>https://vault.wrir.org/shows/202611291500.TheMotherlandInfluenceTheOtherBlackMusic.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202611291500.TheMotherlandInfluenceTheOtherBlackMusic.mp3"
-        length="172606269"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 29 Nov 2026 15:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/ambiance-congo-the-other-black-music/202611291500</guid>
       <itunes:author>WRIR-LP</itunes:author>
       <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
     </item>

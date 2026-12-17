@@ -11,6 +11,18 @@
     <language>en-US</language>
     <item>
       <title>Wednesday Breakfast Blend</title>
+      <link>https://vault.wrir.org/shows/202612160600.WednesdayBreakfastBlend.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612160600.WednesdayBreakfastBlend.mp3"
+        length="172608947"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/wednesday-morning-breakfast-blend/202612160600</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Wednesday Breakfast Blend</title>
       <link>https://vault.wrir.org/shows/202612090600.WednesdayBreakfastBlend.mp3</link>
       <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
       <enclosure url="https://vault.wrir.org/shows/202612090600.WednesdayBreakfastBlend.mp3"

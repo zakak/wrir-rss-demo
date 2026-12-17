@@ -11,6 +11,18 @@
     <language>en-US</language>
     <item>
       <title>If Music Could Talk</title>
+      <link>https://vault.wrir.org/shows/202612131900.IfMusicCouldTalk.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612131900.IfMusicCouldTalk.mp3"
+        length="172579699"
+        type="audio/mpeg"/>
+      <pubDate>Sun, 13 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/if-music-could-talk/202612131900</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>If Music Could Talk</title>
       <link>https://vault.wrir.org/shows/202612061900.IfMusicCouldTalk.mp3</link>
       <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
       <enclosure url="https://vault.wrir.org/shows/202612061900.IfMusicCouldTalk.mp3"
@@ -18,18 +30,6 @@
         type="audio/mpeg"/>
       <pubDate>Sun, 06 Dec 2026 19:00:00 -0500</pubDate>
       <guid isPermaLink="false">https://www.wrir.org/show/if-music-could-talk/202612061900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>If Music Could Talk</title>
-      <link>https://vault.wrir.org/shows/202611291900.IfMusicCouldTalk.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202611291900.IfMusicCouldTalk.mp3"
-        length="172590659"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 29 Nov 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/if-music-could-talk/202611291900</guid>
       <itunes:author>WRIR-LP</itunes:author>
       <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
     </item>
