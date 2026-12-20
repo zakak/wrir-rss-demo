@@ -11,6 +11,18 @@
     <language>en-US</language>
     <item>
       <title>Richmond Business Babes</title>
+      <link>https://vault.wrir.org/shows/202612171100.RichmondBusinessBabes.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612171100.RichmondBusinessBabes.mp3"
+        length="86333917"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 17 Dec 2026 11:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/richmond-biz-babes/202612171100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Richmond Business Babes</title>
       <link>https://vault.wrir.org/shows/202612101100.RichmondBusinessBabes.mp3</link>
       <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
       <enclosure url="https://vault.wrir.org/shows/202612101100.RichmondBusinessBabes.mp3"
@@ -18,18 +30,6 @@
         type="audio/mpeg"/>
       <pubDate>Thu, 10 Dec 2026 11:00:00 -0500</pubDate>
       <guid isPermaLink="false">https://www.wrir.org/show/richmond-biz-babes/202612101100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Richmond Business Babes</title>
-      <link>https://vault.wrir.org/shows/202612031100.RichmondBusinessBabes.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612031100.RichmondBusinessBabes.mp3"
-        length="86332801"
-        type="audio/mpeg"/>
-      <pubDate>Thu, 03 Dec 2026 11:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/richmond-biz-babes/202612031100</guid>
       <itunes:author>WRIR-LP</itunes:author>
       <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
     </item>

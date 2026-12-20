@@ -11,6 +11,18 @@
     <language>en-US</language>
     <item>
       <title>Friday Clock Out / Commonwealth of Notions</title>
+      <link>https://vault.wrir.org/shows/202612181700.FridayClockOutCommonwealthofNotions.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612181700.FridayClockOutCommonwealthofNotions.mp3"
+        length="172608043"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 18 Dec 2026 17:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/friday-clock-out-commonwealth-of-notions/202612181700</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Friday Clock Out / Commonwealth of Notions</title>
       <link>https://vault.wrir.org/shows/202612111700.FridayClockOutCommonwealthofNotions.mp3</link>
       <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
       <enclosure url="https://vault.wrir.org/shows/202612111700.FridayClockOutCommonwealthofNotions.mp3"
@@ -18,18 +30,6 @@
         type="audio/mpeg"/>
       <pubDate>Fri, 11 Dec 2026 17:00:00 -0500</pubDate>
       <guid isPermaLink="false">https://www.wrir.org/show/friday-clock-out-commonwealth-of-notions/202612111700</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Friday Clock Out / Commonwealth of Notions</title>
-      <link>https://vault.wrir.org/shows/202612041700.FridayClockOutCommonwealthofNotions.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612041700.FridayClockOutCommonwealthofNotions.mp3"
-        length="172606449"
-        type="audio/mpeg"/>
-      <pubDate>Fri, 04 Dec 2026 17:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/friday-clock-out-commonwealth-of-notions/202612041700</guid>
       <itunes:author>WRIR-LP</itunes:author>
       <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
     </item>

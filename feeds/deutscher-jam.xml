@@ -11,6 +11,19 @@
     <language>en-US</language>
     <item>
       <title>Deutscher Jam</title>
+      <link>https://vault.wrir.org/shows/202612181900.DeutscherJam.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612181900.DeutscherJam.mp3"
+        length="172603533"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 18 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/deutscher-jam/202612181900</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2020/07/german-flag1-150x150.png"/>
+    </item>
+    <item>
+      <title>Deutscher Jam</title>
       <link>https://vault.wrir.org/shows/202612111900.DeutscherJam.mp3</link>
       <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
       <enclosure url="https://vault.wrir.org/shows/202612111900.DeutscherJam.mp3"
@@ -18,19 +31,6 @@
         type="audio/mpeg"/>
       <pubDate>Fri, 11 Dec 2026 19:00:00 -0500</pubDate>
       <guid isPermaLink="false">https://www.wrir.org/show/deutscher-jam/202612111900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2020/07/german-flag1-150x150.png"/>
-    </item>
-    <item>
-      <title>Deutscher Jam</title>
-      <link>https://vault.wrir.org/shows/202612041900.DeutscherJam.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612041900.DeutscherJam.mp3"
-        length="172605217"
-        type="audio/mpeg"/>
-      <pubDate>Fri, 04 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/deutscher-jam/202612041900</guid>
       <itunes:author>WRIR-LP</itunes:author>
       <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
       <itunes:image href="https://www.wrir.org/wp-content/uploads/2020/07/german-flag1-150x150.png"/>
