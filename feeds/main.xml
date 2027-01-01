@@ -10,6 +10,1617 @@
     <description>Richmond Independent Radio archive stream distribution feed for program: Main Archive Directory.</description>
     <language>en-US</language>
     <item>
+      <title>Life is a Mixtape / MIDI Mornings</title>
+      <link>https://vault.wrir.org/shows/202701010600.LifeisaMixtapeMIDIMornings.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202701010600.LifeisaMixtapeMIDIMornings.mp3"
+        length="172583801"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/life-is-a-mixtape-midi-mornings/202701010600</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/IMG_0028-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Unicorn Power</title>
+      <link>https://vault.wrir.org/shows/202701010300.UnicornPower.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202701010300.UnicornPower.mp3"
+        length="258878701"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 01 Jan 2027 03:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/unicorn-power/202701010300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2022/11/UP.WINTER-PROFILE-150x150.png"/>
+    </item>
+    <item>
+      <title>Neighborhood Wide Web</title>
+      <link>https://vault.wrir.org/shows/202701010100.NeighborhoodWideWeb.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202701010100.NeighborhoodWideWeb.mp3"
+        length="172604933"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 01 Jan 2027 01:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/neighborhood-wide-web/202701010100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2024/06/buelCool2-150x150.png"/>
+    </item>
+    <item>
+      <title>The Mix Room / Catch a Groove</title>
+      <link>https://vault.wrir.org/shows/202612312300.TheMixRoomCatchaGroove.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612312300.TheMixRoomCatchaGroove.mp3"
+        length="172597879"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 23:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/the-mix-room-catch-a-groove/202612312300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2024/02/IMG_7610-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Sunrise Ocean Bender (1st, 3rd)/ Altered Circuitry: ReWired (2nd,4th) / Various (5th)</title>
+      <link>https://vault.wrir.org/shows/202612312100.SunriseOceanBender1st3rdAlteredCircuitryReWired2nd4thVarious5th.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612312100.SunriseOceanBender1st3rdAlteredCircuitryReWired2nd4thVarious5th.mp3"
+        length="172603311"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 21:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/sob-happy-house-altered-circuitry-rewired/202612312100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/SOB_500sq-150x150.png"/>
+    </item>
+    <item>
+      <title>Quantum Live Radio / Whatever I Want</title>
+      <link>https://vault.wrir.org/shows/202612311900.QuantumLiveRadioWhateverIWant.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612311900.QuantumLiveRadioWhateverIWant.mp3"
+        length="172602039"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/quantum-live-radio-whatever-i-want/202612311900</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>The Young Professional / Mid-Atlantic Jams</title>
+      <link>https://vault.wrir.org/shows/202612311700.TheYoungProfessionalMidAtlanticJams.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612311700.TheYoungProfessionalMidAtlanticJams.mp3"
+        length="172581361"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 17:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/the-young-professional-mid-atlantic-jams/202612311700</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Higher Consciousness</title>
+      <link>https://vault.wrir.org/shows/202612311500.HigherConsciousness.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612311500.HigherConsciousness.mp3"
+        length="172604993"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 15:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/higher-consciousness/202612311500</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Alternative Milestones</title>
+      <link>https://vault.wrir.org/shows/202612311300.AlternativeMilestones.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612311300.AlternativeMilestones.mp3"
+        length="172602321"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 13:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/alternative-milestones/202612311300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2024/06/AlternativeMilestonesLogo-150x150.png"/>
+    </item>
+    <item>
+      <title>Women &amp;amp; Politics</title>
+      <link>https://vault.wrir.org/shows/202612311200.WomenPolitics.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612311200.WomenPolitics.mp3"
+        length="86339797"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/women-and-politics/202612311200</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2020/05/38437946_1885840838413640_6615214955509579776_o-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Richmond Business Babes</title>
+      <link>https://vault.wrir.org/shows/202612311100.RichmondBusinessBabes.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612311100.RichmondBusinessBabes.mp3"
+        length="86305869"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 11:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/richmond-biz-babes/202612311100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Embrace Matters of Richmond</title>
+      <link>https://vault.wrir.org/shows/202612311000.EmbraceMattersofRichmond.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612311000.EmbraceMattersofRichmond.mp3"
+        length="86338571"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 10:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/embracing-matters-of-richmond/202612311000</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Breakfast Blend w/ Galaxy Girl &amp;amp; Friends</title>
+      <link>https://vault.wrir.org/shows/202612310600.BreakfastBlendwGalaxyGirlFriends.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612310600.BreakfastBlendwGalaxyGirlFriends.mp3"
+        length="172612017"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/breakfast-blend-w-galaxy-girl/202612310600</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2025/05/BreakfastBlendCerealPic-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Encore Music and Local Talk Shows</title>
+      <link>https://vault.wrir.org/shows/202612310400.EncoreMusicandLocalTalkShows.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612310400.EncoreMusicandLocalTalkShows.mp3"
+        length="172606249"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 04:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612310400</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
+    </item>
+    <item>
+      <title>A Drone’s Life</title>
+      <link>https://vault.wrir.org/shows/202612310100.ADronesLife.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612310100.ADronesLife.mp3"
+        length="172606231"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 01:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/a-drones-life/202612310100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2022/11/download-11-150x150.jpg"/>
+    </item>
+    <item>
+      <title>The Church of the Ecstatic</title>
+      <link>https://vault.wrir.org/shows/202612302300.TheChurchoftheEcstatic.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612302300.TheChurchoftheEcstatic.mp3"
+        length="172610297"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 23:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/the-church-of-the-ecstatic/202612302300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/lights2-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Mercury Falls</title>
+      <link>https://vault.wrir.org/shows/202612302100.MercuryFalls.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612302100.MercuryFalls.mp3"
+        length="172604677"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 21:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/mercury-falls/202612302100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/963770_553136201401933_1405451866_o-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Midtown Swing</title>
+      <link>https://vault.wrir.org/shows/202612301900.MidtownSwing.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612301900.MidtownSwing.mp3"
+        length="172603257"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/midtown-swing/202612301900</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2021/05/dj-150x150.jpg"/>
+    </item>
+    <item>
+      <title>The Lotus Land Show</title>
+      <link>https://vault.wrir.org/shows/202612301700.TheLotusLandShow.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612301700.TheLotusLandShow.mp3"
+        length="172581327"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 17:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/the-lotus-land-show/202612301700</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/1488776_10151934059655988_256674067_n-0x70.jpg"/>
+    </item>
+    <item>
+      <title>Dream Girl Radio / EXT SRC</title>
+      <link>https://vault.wrir.org/shows/202612301500.DreamGirlRadioEXTSRC.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612301500.DreamGirlRadioEXTSRC.mp3"
+        length="172603559"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/dream-girl-radio-ext-src-01/202612301500</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Left Field with Duncan (1st &amp;amp; 3rd) / RUMBLE PACK! (2nd &amp;amp; 4th)</title>
+      <link>https://vault.wrir.org/shows/202612301300.LeftFieldwithDuncan1st3rdRUMBLEPACK2nd4th.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612301300.LeftFieldwithDuncan1st3rdRUMBLEPACK2nd4th.mp3"
+        length="172603539"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/left-field-with-duncan-rumble-pack/202612301300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>What Wakes Me Up/Moccasin Tracks</title>
+      <link>https://vault.wrir.org/shows/202612301200.WhatWakesMeUpMoccasinTracks.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612301200.WhatWakesMeUpMoccasinTracks.mp3"
+        length="86311775"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/what-wakes-me-up/202612301200</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>How 2 Human/Rising Up with Sonali</title>
+      <link>https://vault.wrir.org/shows/202612301100.How2HumanRisingUpwithSonali.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612301100.How2HumanRisingUpwithSonali.mp3"
+        length="86336999"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 11:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/how-2-human/202612301100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Wednesday Breakfast Blend</title>
+      <link>https://vault.wrir.org/shows/202612300600.WednesdayBreakfastBlend.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612300600.WednesdayBreakfastBlend.mp3"
+        length="172599645"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/wednesday-morning-breakfast-blend/202612300600</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Encore Music and Local Talk Shows</title>
+      <link>https://vault.wrir.org/shows/202612300400.EncoreMusicandLocalTalkShows.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612300400.EncoreMusicandLocalTalkShows.mp3"
+        length="172605225"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 04:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612300400</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
+    </item>
+    <item>
+      <title>FREQUENCY</title>
+      <link>https://vault.wrir.org/shows/202612300100.FREQUENCY.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612300100.FREQUENCY.mp3"
+        length="172605047"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 01:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/frequency/202612300100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/Frequency_Promo_bw-150x150.png"/>
+    </item>
+    <item>
+      <title>Dog Germs / PND (punk’s not dead)</title>
+      <link>https://vault.wrir.org/shows/202612292300.DogGermsPNDpunksnotdead.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612292300.DogGermsPNDpunksnotdead.mp3"
+        length="172601897"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 23:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/dog-germs/202612292300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/Dog-Germs_thumb-0x70.jpg"/>
+    </item>
+    <item>
+      <title>Kaleidoscope Soul / Interstellar Elevator</title>
+      <link>https://vault.wrir.org/shows/202612292100.KaleidoscopeSoulInterstellarElevator.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612292100.KaleidoscopeSoulInterstellarElevator.mp3"
+        length="172576985"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 21:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/kaleidoscopic-soul/202612292100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Handful Of Brains</title>
+      <link>https://vault.wrir.org/shows/202612291900.HandfulOfBrains.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612291900.HandfulOfBrains.mp3"
+        length="172607469"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/handful-of-brains/202612291900</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2019/03/handful-of-brains-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Wide Ear Folk</title>
+      <link>https://vault.wrir.org/shows/202612291700.WideEarFolk.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612291700.WideEarFolk.mp3"
+        length="172606379"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 17:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/wideearfolk-lifeisamixtape/202612291700</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/sIMG_0705-0x70.jpg"/>
+    </item>
+    <item>
+      <title>Sacred Grove (1st &amp;amp; 3rd) / Single Use (2nd &amp;amp; 4th)</title>
+      <link>https://vault.wrir.org/shows/202612291500.SacredGrove1st3rdSingleUse2nd4th.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612291500.SacredGrove1st3rdSingleUse2nd4th.mp3"
+        length="172604811"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/sacredgrove-singleuse/202612291500</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Outer Focus (1st Tuesdays)</title>
+      <link>https://vault.wrir.org/shows/202612291300.OuterFocus1stTuesdays.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612291300.OuterFocus1stTuesdays.mp3"
+        length="172603539"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/outerfocus/202612291300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2025/01/OUTER-FOCUS-150x150.png"/>
+    </item>
+    <item>
+      <title>A Grain of Sand</title>
+      <link>https://vault.wrir.org/shows/202612291230.AGrainofSand.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612291230.AGrainofSand.mp3"
+        length="43185053"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 12:30:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/a-grain-of-sand/202612291230</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/11/IMG_3042-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Mr. Dad’s Storytime</title>
+      <link>https://vault.wrir.org/shows/202612291100.MrDadsStorytime.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612291100.MrDadsStorytime.mp3"
+        length="86335303"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 11:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/mr-dads-storytime/202612291100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2021/02/BA3F4396-AD2F-4D4D-925C-FB001DA5164D_4_5005_c-150x150.jpeg"/>
+    </item>
+    <item>
+      <title>With Good Reason</title>
+      <link>https://vault.wrir.org/shows/202612290900.WithGoodReason.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612290900.WithGoodReason.mp3"
+        length="86331561"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/with-good-reason/202612290900</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2019/12/16E88038-B31C-448C-870A-F8E8430E7AB1-150x150.jpeg"/>
+    </item>
+    <item>
+      <title>Where The Bears Sing</title>
+      <link>https://vault.wrir.org/shows/202612290600.WhereTheBearsSing.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612290600.WhereTheBearsSing.mp3"
+        length="172599645"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/where-the-bears-sing/202612290600</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Encore Music and Local Talk Shows</title>
+      <link>https://vault.wrir.org/shows/202612290400.EncoreMusicandLocalTalkShows.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612290400.EncoreMusicandLocalTalkShows.mp3"
+        length="172603825"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 04:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612290400</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
+    </item>
+    <item>
+      <title>Metal Box</title>
+      <link>https://vault.wrir.org/shows/202612290100.MetalBox.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612290100.MetalBox.mp3"
+        length="172580007"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 01:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/metal-box/202612290100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Richmond Cryptoids</title>
+      <link>https://vault.wrir.org/shows/202612282300.RichmondCryptoids.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612282300.RichmondCryptoids.mp3"
+        length="172613325"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 23:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/richmond-cryptoids/202612282300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2021/09/ZomboMeme-11042022123439-150x150.jpg"/>
+    </item>
+    <item>
+      <title>The Man in the Gray Flannel Suit / Soul II Soul</title>
+      <link>https://vault.wrir.org/shows/202612282100.TheManintheGrayFlannelSuitSoulIISoul.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612282100.TheManintheGrayFlannelSuitSoulIISoul.mp3"
+        length="172603505"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 21:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/flannelsuit-nighttime/202612282100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/D07565CD-593F-4FAC-BB67-71CA19ABDCA7-150x150.jpeg"/>
+    </item>
+    <item>
+      <title>The Edge of Americana / Time Again Radio</title>
+      <link>https://vault.wrir.org/shows/202612281900.TheEdgeofAmericanaTimeAgainRadio.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612281900.TheEdgeofAmericanaTimeAgainRadio.mp3"
+        length="172595347"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/edgeofamericana-timeagainradio/202612281900</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/sIMG_1364-0x70.jpg"/>
+    </item>
+    <item>
+      <title>French Kiss / With Love</title>
+      <link>https://vault.wrir.org/shows/202612281700.FrenchKissWithLove.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612281700.FrenchKissWithLove.mp3"
+        length="172578539"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 17:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/french-kiss/202612281700</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Richmond Counterculture / Shockoe Sessions</title>
+      <link>https://vault.wrir.org/shows/202612281500.RichmondCountercultureShockoeSessions.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612281500.RichmondCountercultureShockoeSessions.mp3"
+        length="172609205"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/richmond-counterculture/202612281500</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Best in Blues</title>
+      <link>https://vault.wrir.org/shows/202612281300.BestinBlues.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612281300.BestinBlues.mp3"
+        length="172606567"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 13:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/the-best-in-blues/202612281300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2026/11/Best-in-Blues-modern-logo-100x54.jpg"/>
+    </item>
+    <item>
+      <title>Biscuits ‘n’ Groovy w/ Bee Gee</title>
+      <link>https://vault.wrir.org/shows/202612280600.BiscuitsnGroovywBeeGee.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612280600.BiscuitsnGroovywBeeGee.mp3"
+        length="172611807"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/biscuits-n-groovy-w-bee-gee/202612280600</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2025/04/unnamed-1-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Dawn Chorus</title>
+      <link>https://vault.wrir.org/shows/202612280400.DawnChorus.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612280400.DawnChorus.mp3"
+        length="172603387"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 04:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/dawn-chorus/202612280400</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Encore Music and Local Talk Shows</title>
+      <link>https://vault.wrir.org/shows/202612280300.EncoreMusicandLocalTalkShows.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612280300.EncoreMusicandLocalTalkShows.mp3"
+        length="86334307"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 03:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612280300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
+    </item>
+    <item>
+      <title>Global A Go-Go</title>
+      <link>https://vault.wrir.org/shows/202612280100.GlobalAGoGo.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612280100.GlobalAGoGo.mp3"
+        length="172601957"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 01:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/global-a-go-go/202612280100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/Bill-at-Burkina-border-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Just Cause / Double Dream</title>
+      <link>https://vault.wrir.org/shows/202612272300.JustCauseDoubleDream.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612272300.JustCauseDoubleDream.mp3"
+        length="172588461"
+        type="audio/mpeg"/>
+      <pubDate>Sun, 27 Dec 2026 23:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/just-cause-double-dream/202612272300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>House of SWÉ (1st &amp;amp; 3rd) / Otherworlds (2nd &amp;amp; 4th)</title>
+      <link>https://vault.wrir.org/shows/202612272100.HouseofSWÉ1st3rdOtherworlds2nd4th.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612272100.HouseofSWÉ1st3rdOtherworlds2nd4th.mp3"
+        length="52428800"
+        type="audio/mpeg"/>
+      <pubDate>Sun, 27 Dec 2026 21:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/house-of-swe-otherworlds/202612272100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>If Music Could Talk</title>
+      <link>https://vault.wrir.org/shows/202612271900.IfMusicCouldTalk.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612271900.IfMusicCouldTalk.mp3"
+        length="172600691"
+        type="audio/mpeg"/>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/if-music-could-talk/202612271900</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Turn of the Century</title>
+      <link>https://vault.wrir.org/shows/202612271700.TurnoftheCentury.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612271700.TurnoftheCentury.mp3"
+        length="172605201"
+        type="audio/mpeg"/>
+      <pubDate>Sun, 27 Dec 2026 17:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/turn-of-the-century/202612271700</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2026/10/2-80x100.png"/>
+    </item>
+    <item>
+      <title>The Motherland Influence / The Other Black Music</title>
+      <link>https://vault.wrir.org/shows/202612271500.TheMotherlandInfluenceTheOtherBlackMusic.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612271500.TheMotherlandInfluenceTheOtherBlackMusic.mp3"
+        length="129544743"
+        type="audio/mpeg"/>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/ambiance-congo-the-other-black-music/202612271500</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Stop the Madness Latino</title>
+      <link>https://vault.wrir.org/shows/202612271300.StoptheMadnessLatino.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612271300.StoptheMadnessLatino.mp3"
+        length="172578545"
+        type="audio/mpeg"/>
+      <pubDate>Sun, 27 Dec 2026 13:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/stop-the-madness-latino/202612271300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2026/01/STM-PICTURE-768x682-1-100x89.png"/>
+    </item>
+    <item>
+      <title>The Sunday Morning Jazz Show</title>
+      <link>https://vault.wrir.org/shows/202612270900.TheSundayMorningJazzShow.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612270900.TheSundayMorningJazzShow.mp3"
+        length="345138419"
+        type="audio/mpeg"/>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/the-sunday-morning-jazz-show/202612270900</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/WRIR-LP_2009-70x0.png"/>
+    </item>
+    <item>
+      <title>The Jagar Morning Show</title>
+      <link>https://vault.wrir.org/shows/202612270600.TheJagarMorningShow.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612270600.TheJagarMorningShow.mp3"
+        length="258885379"
+        type="audio/mpeg"/>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/jagar-morning-show/202612270600</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2019/03/IMG_5360-150x150.jpeg"/>
+    </item>
+    <item>
+      <title>Encore Music and Local Talk Shows</title>
+      <link>https://vault.wrir.org/shows/202612270300.EncoreMusicandLocalTalkShows.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612270300.EncoreMusicandLocalTalkShows.mp3"
+        length="258878827"
+        type="audio/mpeg"/>
+      <pubDate>Sun, 27 Dec 2026 03:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612270300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
+    </item>
+    <item>
+      <title>Hip-Hop for the Rest of Us</title>
+      <link>https://vault.wrir.org/shows/202612270100.HipHopfortheRestofUs.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612270100.HipHopfortheRestofUs.mp3"
+        length="172602077"
+        type="audio/mpeg"/>
+      <pubDate>Sun, 27 Dec 2026 01:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/hip-hop-for-the-rest-of-us/202612270100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/blaq-0x70.jpg"/>
+    </item>
+    <item>
+      <title>House Music Sessions</title>
+      <link>https://vault.wrir.org/shows/202612262300.HouseMusicSessions.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612262300.HouseMusicSessions.mp3"
+        length="172595467"
+        type="audio/mpeg"/>
+      <pubDate>Sat, 26 Dec 2026 23:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/house-music-sessions/202612262300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/Vince-Slay-150x150.jpg"/>
+    </item>
+    <item>
+      <title>FREQUENCY</title>
+      <link>https://vault.wrir.org/shows/202612262100.FREQUENCY.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612262100.FREQUENCY.mp3"
+        length="172603369"
+        type="audio/mpeg"/>
+      <pubDate>Sat, 26 Dec 2026 21:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/frequency/202612262100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/Frequency_Promo_bw-150x150.png"/>
+    </item>
+    <item>
+      <title>Panoramic / Club Unity</title>
+      <link>https://vault.wrir.org/shows/202612261900.PanoramicClubUnity.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612261900.PanoramicClubUnity.mp3"
+        length="172600845"
+        type="audio/mpeg"/>
+      <pubDate>Sat, 26 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/panoramic-clubunity/202612261900</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2021/10/artworks-YSWRloCNAQYiywgK-NEPp9g-t500x500-100x100.jpg"/>
+    </item>
+    <item>
+      <title>River City Limits</title>
+      <link>https://vault.wrir.org/shows/202612261700.RiverCityLimits.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612261700.RiverCityLimits.mp3"
+        length="172579689"
+        type="audio/mpeg"/>
+      <pubDate>Sat, 26 Dec 2026 17:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/river-city-limits/202612261700</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/RCL3_thunb-0x70.jpg"/>
+    </item>
+    <item>
+      <title>End Of The Century</title>
+      <link>https://vault.wrir.org/shows/202612261500.EndOfTheCentury.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612261500.EndOfTheCentury.mp3"
+        length="172606121"
+        type="audio/mpeg"/>
+      <pubDate>Sat, 26 Dec 2026 15:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/end-of-the-century/202612261500</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2016/10/EotC-150x150.png"/>
+    </item>
+    <item>
+      <title>Cause and Effect</title>
+      <link>https://vault.wrir.org/shows/202612261300.CauseandEffect.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612261300.CauseandEffect.mp3"
+        length="172606431"
+        type="audio/mpeg"/>
+      <pubDate>Sat, 26 Dec 2026 13:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/cause-and-effect/202612261300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/Tim-C-and-E-smallPic-86x100.jpg"/>
+    </item>
+    <item>
+      <title>Paul’s Boutique / Alley Oop’s Nolde Oldies</title>
+      <link>https://vault.wrir.org/shows/202612261100.PaulsBoutiqueAlleyOopsNoldeOldies.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612261100.PaulsBoutiqueAlleyOopsNoldeOldies.mp3"
+        length="172607515"
+        type="audio/mpeg"/>
+      <pubDate>Sat, 26 Dec 2026 11:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/pauls-boutique-noldeoldies/202612261100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/Gisforgroovy-150x150.jpg"/>
+    </item>
+    <item>
+      <title>The British Breakfast</title>
+      <link>https://vault.wrir.org/shows/202612260900.TheBritishBreakfast.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612260900.TheBritishBreakfast.mp3"
+        length="172579655"
+        type="audio/mpeg"/>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/the-british-breakfast/202612260900</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/IMG_3450-150x150.jpeg"/>
+    </item>
+    <item>
+      <title>Clean House / Half Awake</title>
+      <link>https://vault.wrir.org/shows/202612260700.CleanHouseHalfAwake.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612260700.CleanHouseHalfAwake.mp3"
+        length="172602183"
+        type="audio/mpeg"/>
+      <pubDate>Sat, 26 Dec 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/clean-house-half-awake/202612260700</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2022/11/8C6D3FDE-2A15-43B6-A658-848D48BA27DC-100x100.jpg"/>
+    </item>
+    <item>
+      <title>Encore Music and Local Talk Shows</title>
+      <link>https://vault.wrir.org/shows/202612260600.EncoreMusicandLocalTalkShows.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612260600.EncoreMusicandLocalTalkShows.mp3"
+        length="86349379"
+        type="audio/mpeg"/>
+      <pubDate>Sat, 26 Dec 2026 06:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612260600</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
+    </item>
+    <item>
+      <title>Live from the Audience</title>
+      <link>https://vault.wrir.org/shows/202612260300.LivefromtheAudience.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612260300.LivefromtheAudience.mp3"
+        length="258850509"
+        type="audio/mpeg"/>
+      <pubDate>Sat, 26 Dec 2026 03:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/live-from-the-audience/202612260300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2020/09/IMG_5107-150x150.jpeg"/>
+    </item>
+    <item>
+      <title>Encore Music and Local Talk Shows</title>
+      <link>https://vault.wrir.org/shows/202612260100.EncoreMusicandLocalTalkShows.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612260100.EncoreMusicandLocalTalkShows.mp3"
+        length="172606619"
+        type="audio/mpeg"/>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612260100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
+    </item>
+    <item>
+      <title>The Lunar Orbit / Twilight Dispatch</title>
+      <link>https://vault.wrir.org/shows/202612252300.TheLunarOrbitTwilightDispatch.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612252300.TheLunarOrbitTwilightDispatch.mp3"
+        length="172601921"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 23:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/the-lunar-orbit-twilight-dispatch/202612252300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Guitar Inferno</title>
+      <link>https://vault.wrir.org/shows/202612252100.GuitarInferno.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612252100.GuitarInferno.mp3"
+        length="172606431"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 21:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/guitar-inferno/202612252100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2026/01/zzzz-768x433-1-100x56.jpg"/>
+    </item>
+    <item>
+      <title>Deutscher Jam</title>
+      <link>https://vault.wrir.org/shows/202612251900.DeutscherJam.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612251900.DeutscherJam.mp3"
+        length="172598125"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/deutscher-jam/202612251900</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2020/07/german-flag1-150x150.png"/>
+    </item>
+    <item>
+      <title>Friday Clock Out / Commonwealth of Notions</title>
+      <link>https://vault.wrir.org/shows/202612251700.FridayClockOutCommonwealthofNotions.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612251700.FridayClockOutCommonwealthofNotions.mp3"
+        length="172609339"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 17:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/friday-clock-out-commonwealth-of-notions/202612251700</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>POP Goes The World! / What the Fontaine?!</title>
+      <link>https://vault.wrir.org/shows/202612251500.POPGoesTheWorldWhattheFontaine.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612251500.POPGoesTheWorldWhattheFontaine.mp3"
+        length="172578201"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 15:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/pop-goes-the-world/202612251500</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/pop_goes_the_world-0x70.jpg"/>
+    </item>
+    <item>
+      <title>Quality Time</title>
+      <link>https://vault.wrir.org/shows/202612251300.QualityTime.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612251300.QualityTime.mp3"
+        length="172600877"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 13:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/quality-time/202612251300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Bossa Brazil</title>
+      <link>https://vault.wrir.org/shows/202612251200.BossaBrazil.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612251200.BossaBrazil.mp3"
+        length="86335701"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/bossa-brazil/202612251200</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2026/02/Bossa-Brazil-450x450-1-100x100.png"/>
+    </item>
+    <item>
+      <title>SIFTER for the Ear</title>
+      <link>https://vault.wrir.org/shows/202612251130.SIFTERfortheEar.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612251130.SIFTERfortheEar.mp3"
+        length="43197587"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 11:30:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/sifter-for-the-ear/202612251130</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2022/03/SIFTER-for-the-ear-logo-1-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Bumps N Banter</title>
+      <link>https://vault.wrir.org/shows/202612251100.BumpsNBanter.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612251100.BumpsNBanter.mp3"
+        length="43195795"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 11:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/bumps-n-banter/202612251100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/IMG_0967-150x150.jpg"/>
+    </item>
+    <item>
+      <title>This Way Out</title>
+      <link>https://vault.wrir.org/shows/202612251030.ThisWayOut.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612251030.ThisWayOut.mp3"
+        length="43197429"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 10:30:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/this-way-out/202612251030</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2016/05/This-Way-Out-150x150.jpg"/>
+    </item>
+    <item>
+      <title>WRIR Presents</title>
+      <link>https://vault.wrir.org/shows/202612251000.WRIRPresents.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612251000.WRIRPresents.mp3"
+        length="43195785"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 10:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/wrirpresents/202612251000</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2018/11/A519D531-2276-411E-95F8-748618F19B6E-150x150.jpeg"/>
+    </item>
+    <item>
+      <title>WRIR Presents</title>
+      <link>https://vault.wrir.org/shows/202612250900.WRIRPresents.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612250900.WRIRPresents.mp3"
+        length="86331323"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/wrirpresents/202612250900</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2018/11/A519D531-2276-411E-95F8-748618F19B6E-150x150.jpeg"/>
+    </item>
+    <item>
+      <title>Life is a Mixtape / MIDI Mornings</title>
+      <link>https://vault.wrir.org/shows/202612250600.LifeisaMixtapeMIDIMornings.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612250600.LifeisaMixtapeMIDIMornings.mp3"
+        length="172588321"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/life-is-a-mixtape-midi-mornings/202612250600</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/IMG_0028-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Unicorn Power</title>
+      <link>https://vault.wrir.org/shows/202612250300.UnicornPower.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612250300.UnicornPower.mp3"
+        length="258875891"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 03:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/unicorn-power/202612250300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2022/11/UP.WINTER-PROFILE-150x150.png"/>
+    </item>
+    <item>
+      <title>Neighborhood Wide Web</title>
+      <link>https://vault.wrir.org/shows/202612250100.NeighborhoodWideWeb.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612250100.NeighborhoodWideWeb.mp3"
+        length="172607575"
+        type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 01:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/neighborhood-wide-web/202612250100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2024/06/buelCool2-150x150.png"/>
+    </item>
+    <item>
+      <title>The Mix Room / Catch a Groove</title>
+      <link>https://vault.wrir.org/shows/202612242300.TheMixRoomCatchaGroove.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612242300.TheMixRoomCatchaGroove.mp3"
+        length="172584097"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 23:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/the-mix-room-catch-a-groove/202612242300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2024/02/IMG_7610-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Sunrise Ocean Bender (1st, 3rd)/ Altered Circuitry: ReWired (2nd,4th) / Various (5th)</title>
+      <link>https://vault.wrir.org/shows/202612242100.SunriseOceanBender1st3rdAlteredCircuitryReWired2nd4thVarious5th.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612242100.SunriseOceanBender1st3rdAlteredCircuitryReWired2nd4thVarious5th.mp3"
+        length="172606659"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 21:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/sob-happy-house-altered-circuitry-rewired/202612242100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/SOB_500sq-150x150.png"/>
+    </item>
+    <item>
+      <title>Quantum Live Radio / Whatever I Want</title>
+      <link>https://vault.wrir.org/shows/202612241900.QuantumLiveRadioWhateverIWant.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612241900.QuantumLiveRadioWhateverIWant.mp3"
+        length="172599605"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/quantum-live-radio-whatever-i-want/202612241900</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>The Young Professional / Mid-Atlantic Jams</title>
+      <link>https://vault.wrir.org/shows/202612241700.TheYoungProfessionalMidAtlanticJams.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612241700.TheYoungProfessionalMidAtlanticJams.mp3"
+        length="172608019"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 17:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/the-young-professional-mid-atlantic-jams/202612241700</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Higher Consciousness</title>
+      <link>https://vault.wrir.org/shows/202612241500.HigherConsciousness.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612241500.HigherConsciousness.mp3"
+        length="172603321"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/higher-consciousness/202612241500</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Alternative Milestones</title>
+      <link>https://vault.wrir.org/shows/202612241300.AlternativeMilestones.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612241300.AlternativeMilestones.mp3"
+        length="172581391"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 13:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/alternative-milestones/202612241300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2024/06/AlternativeMilestonesLogo-150x150.png"/>
+    </item>
+    <item>
+      <title>Women &amp;amp; Politics</title>
+      <link>https://vault.wrir.org/shows/202612241200.WomenPolitics.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612241200.WomenPolitics.mp3"
+        length="86345501"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/women-and-politics/202612241200</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2020/05/38437946_1885840838413640_6615214955509579776_o-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Richmond Business Babes</title>
+      <link>https://vault.wrir.org/shows/202612241100.RichmondBusinessBabes.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612241100.RichmondBusinessBabes.mp3"
+        length="86335395"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 11:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/richmond-biz-babes/202612241100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Embrace Matters of Richmond</title>
+      <link>https://vault.wrir.org/shows/202612241000.EmbraceMattersofRichmond.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612241000.EmbraceMattersofRichmond.mp3"
+        length="86308797"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/embracing-matters-of-richmond/202612241000</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Breakfast Blend w/ Galaxy Girl &amp;amp; Friends</title>
+      <link>https://vault.wrir.org/shows/202612240600.BreakfastBlendwGalaxyGirlFriends.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612240600.BreakfastBlendwGalaxyGirlFriends.mp3"
+        length="172615877"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/breakfast-blend-w-galaxy-girl/202612240600</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2025/05/BreakfastBlendCerealPic-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Encore Music and Local Talk Shows</title>
+      <link>https://vault.wrir.org/shows/202612240400.EncoreMusicandLocalTalkShows.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612240400.EncoreMusicandLocalTalkShows.mp3"
+        length="172600901"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 04:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612240400</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
+    </item>
+    <item>
+      <title>A Drone’s Life</title>
+      <link>https://vault.wrir.org/shows/202612240100.ADronesLife.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612240100.ADronesLife.mp3"
+        length="172580031"
+        type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 01:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/a-drones-life/202612240100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2022/11/download-11-150x150.jpg"/>
+    </item>
+    <item>
+      <title>The Church of the Ecstatic</title>
+      <link>https://vault.wrir.org/shows/202612232300.TheChurchoftheEcstatic.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612232300.TheChurchoftheEcstatic.mp3"
+        length="172597699"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 23:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/the-church-of-the-ecstatic/202612232300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/lights2-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Mercury Falls</title>
+      <link>https://vault.wrir.org/shows/202612232100.MercuryFalls.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612232100.MercuryFalls.mp3"
+        length="172605157"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 21:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/mercury-falls/202612232100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/963770_553136201401933_1405451866_o-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Midtown Swing</title>
+      <link>https://vault.wrir.org/shows/202612231900.MidtownSwing.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612231900.MidtownSwing.mp3"
+        length="172603737"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/midtown-swing/202612231900</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2021/05/dj-150x150.jpg"/>
+    </item>
+    <item>
+      <title>The Lotus Land Show</title>
+      <link>https://vault.wrir.org/shows/202612231700.TheLotusLandShow.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612231700.TheLotusLandShow.mp3"
+        length="172608873"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 17:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/the-lotus-land-show/202612231700</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/1488776_10151934059655988_256674067_n-0x70.jpg"/>
+    </item>
+    <item>
+      <title>Dream Girl Radio / EXT SRC</title>
+      <link>https://vault.wrir.org/shows/202612231500.DreamGirlRadioEXTSRC.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612231500.DreamGirlRadioEXTSRC.mp3"
+        length="172603253"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/dream-girl-radio-ext-src-01/202612231500</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Left Field with Duncan (1st &amp;amp; 3rd) / RUMBLE PACK! (2nd &amp;amp; 4th)</title>
+      <link>https://vault.wrir.org/shows/202612231300.LeftFieldwithDuncan1st3rdRUMBLEPACK2nd4th.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612231300.LeftFieldwithDuncan1st3rdRUMBLEPACK2nd4th.mp3"
+        length="172603381"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 13:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/left-field-with-duncan-rumble-pack/202612231300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>What Wakes Me Up/Moccasin Tracks</title>
+      <link>https://vault.wrir.org/shows/202612231200.WhatWakesMeUpMoccasinTracks.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612231200.WhatWakesMeUpMoccasinTracks.mp3"
+        length="86321781"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/what-wakes-me-up/202612231200</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>How 2 Human/Rising Up with Sonali</title>
+      <link>https://vault.wrir.org/shows/202612231100.How2HumanRisingUpwithSonali.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612231100.How2HumanRisingUpwithSonali.mp3"
+        length="86332971"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 11:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/how-2-human/202612231100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Wednesday Breakfast Blend</title>
+      <link>https://vault.wrir.org/shows/202612230600.WednesdayBreakfastBlend.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612230600.WednesdayBreakfastBlend.mp3"
+        length="172602333"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/wednesday-morning-breakfast-blend/202612230600</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Encore Music and Local Talk Shows</title>
+      <link>https://vault.wrir.org/shows/202612230400.EncoreMusicandLocalTalkShows.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612230400.EncoreMusicandLocalTalkShows.mp3"
+        length="172606365"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 04:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612230400</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
+    </item>
+    <item>
+      <title>FREQUENCY</title>
+      <link>https://vault.wrir.org/shows/202612230100.FREQUENCY.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612230100.FREQUENCY.mp3"
+        length="172601987"
+        type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 01:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/frequency/202612230100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/Frequency_Promo_bw-150x150.png"/>
+    </item>
+    <item>
+      <title>Dog Germs / PND (punk’s not dead)</title>
+      <link>https://vault.wrir.org/shows/202612222300.DogGermsPNDpunksnotdead.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612222300.DogGermsPNDpunksnotdead.mp3"
+        length="172582857"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 23:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/dog-germs/202612222300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/Dog-Germs_thumb-0x70.jpg"/>
+    </item>
+    <item>
+      <title>Kaleidoscope Soul / Interstellar Elevator</title>
+      <link>https://vault.wrir.org/shows/202612222100.KaleidoscopeSoulInterstellarElevator.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612222100.KaleidoscopeSoulInterstellarElevator.mp3"
+        length="172610723"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/kaleidoscopic-soul/202612222100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Handful Of Brains</title>
+      <link>https://vault.wrir.org/shows/202612221900.HandfulOfBrains.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612221900.HandfulOfBrains.mp3"
+        length="172602451"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/handful-of-brains/202612221900</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2019/03/handful-of-brains-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Wide Ear Folk</title>
+      <link>https://vault.wrir.org/shows/202612221700.WideEarFolk.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612221700.WideEarFolk.mp3"
+        length="172607587"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 17:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/wideearfolk-lifeisamixtape/202612221700</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/sIMG_0705-0x70.jpg"/>
+    </item>
+    <item>
+      <title>Sacred Grove (1st &amp;amp; 3rd) / Single Use (2nd &amp;amp; 4th)</title>
+      <link>https://vault.wrir.org/shows/202612221500.SacredGrove1st3rdSingleUse2nd4th.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612221500.SacredGrove1st3rdSingleUse2nd4th.mp3"
+        length="172603515"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/sacredgrove-singleuse/202612221500</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Outer Focus (1st Tuesdays)</title>
+      <link>https://vault.wrir.org/shows/202612221300.OuterFocus1stTuesdays.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612221300.OuterFocus1stTuesdays.mp3"
+        length="172603643"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 13:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/outerfocus/202612221300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2025/01/OUTER-FOCUS-150x150.png"/>
+    </item>
+    <item>
+      <title>A Grain of Sand</title>
+      <link>https://vault.wrir.org/shows/202612221230.AGrainofSand.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612221230.AGrainofSand.mp3"
+        length="43186261"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 12:30:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/a-grain-of-sand/202612221230</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/11/IMG_3042-150x150.jpg"/>
+    </item>
+    <item>
+      <title>Mr. Dad’s Storytime</title>
+      <link>https://vault.wrir.org/shows/202612221100.MrDadsStorytime.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612221100.MrDadsStorytime.mp3"
+        length="86335737"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/mr-dads-storytime/202612221100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2021/02/BA3F4396-AD2F-4D4D-925C-FB001DA5164D_4_5005_c-150x150.jpeg"/>
+    </item>
+    <item>
+      <title>With Good Reason</title>
+      <link>https://vault.wrir.org/shows/202612220900.WithGoodReason.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612220900.WithGoodReason.mp3"
+        length="86331665"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/with-good-reason/202612220900</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2019/12/16E88038-B31C-448C-870A-F8E8430E7AB1-150x150.jpeg"/>
+    </item>
+    <item>
+      <title>Where The Bears Sing</title>
+      <link>https://vault.wrir.org/shows/202612220600.WhereTheBearsSing.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612220600.WhereTheBearsSing.mp3"
+        length="172596471"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/where-the-bears-sing/202612220600</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Encore Music and Local Talk Shows</title>
+      <link>https://vault.wrir.org/shows/202612220400.EncoreMusicandLocalTalkShows.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612220400.EncoreMusicandLocalTalkShows.mp3"
+        length="172603599"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 04:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612220400</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
+    </item>
+    <item>
+      <title>Metal Box</title>
+      <link>https://vault.wrir.org/shows/202612220100.MetalBox.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612220100.MetalBox.mp3"
+        length="172604981"
+        type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 01:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/metal-box/202612220100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Richmond Cryptoids</title>
+      <link>https://vault.wrir.org/shows/202612212300.RichmondCryptoids.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612212300.RichmondCryptoids.mp3"
+        length="172617333"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 23:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/richmond-cryptoids/202612212300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2021/09/ZomboMeme-11042022123439-150x150.jpg"/>
+    </item>
+    <item>
+      <title>The Man in the Gray Flannel Suit / Soul II Soul</title>
+      <link>https://vault.wrir.org/shows/202612212100.TheManintheGrayFlannelSuitSoulIISoul.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612212100.TheManintheGrayFlannelSuitSoulIISoul.mp3"
+        length="172602061"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 21:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/flannelsuit-nighttime/202612212100</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/D07565CD-593F-4FAC-BB67-71CA19ABDCA7-150x150.jpeg"/>
+    </item>
+    <item>
+      <title>The Edge of Americana / Time Again Radio</title>
+      <link>https://vault.wrir.org/shows/202612211900.TheEdgeofAmericanaTimeAgainRadio.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612211900.TheEdgeofAmericanaTimeAgainRadio.mp3"
+        length="172576671"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/edgeofamericana-timeagainradio/202612211900</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/sIMG_1364-0x70.jpg"/>
+    </item>
+    <item>
+      <title>French Kiss / With Love</title>
+      <link>https://vault.wrir.org/shows/202612211700.FrenchKissWithLove.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612211700.FrenchKissWithLove.mp3"
+        length="172607633"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 17:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/french-kiss/202612211700</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Richmond Counterculture / Shockoe Sessions</title>
+      <link>https://vault.wrir.org/shows/202612211500.RichmondCountercultureShockoeSessions.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612211500.RichmondCountercultureShockoeSessions.mp3"
+        length="172606543"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/richmond-counterculture/202612211500</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+    </item>
+    <item>
+      <title>Best in Blues</title>
+      <link>https://vault.wrir.org/shows/202612211300.BestinBlues.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612211300.BestinBlues.mp3"
+        length="172605123"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 13:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/the-best-in-blues/202612211300</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2026/11/Best-in-Blues-modern-logo-100x54.jpg"/>
+    </item>
+    <item>
+      <title>Biscuits ‘n’ Groovy w/ Bee Gee</title>
+      <link>https://vault.wrir.org/shows/202612210600.BiscuitsnGroovywBeeGee.mp3</link>
+      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
+      <enclosure url="https://vault.wrir.org/shows/202612210600.BiscuitsnGroovywBeeGee.mp3"
+        length="172606533"
+        type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 -0500</pubDate>
+      <guid isPermaLink="false">https://www.wrir.org/show/biscuits-n-groovy-w-bee-gee/202612210600</guid>
+      <itunes:author>WRIR-LP</itunes:author>
+      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2025/04/unnamed-1-150x150.jpg"/>
+    </item>
+    <item>
       <title>Dawn Chorus</title>
       <link>https://vault.wrir.org/shows/202612210400.DawnChorus.mp3</link>
       <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
@@ -464,10 +2075,10 @@
         length="43197369"
         type="audio/mpeg"/>
       <pubDate>Fri, 18 Dec 2026 10:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/wrir-presents/202612181000</guid>
+      <guid isPermaLink="false">https://www.wrir.org/show/wrirpresents/202612181000</guid>
       <itunes:author>WRIR-LP</itunes:author>
       <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/A519D531-2276-411E-95F8-748618F19B6E-600x600-1-100x100.jpeg"/>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2018/11/A519D531-2276-411E-95F8-748618F19B6E-150x150.jpeg"/>
     </item>
     <item>
       <title>WRIR Presents</title>
@@ -477,10 +2088,10 @@
         length="86330107"
         type="audio/mpeg"/>
       <pubDate>Fri, 18 Dec 2026 09:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/wrir-presents/202612180900</guid>
+      <guid isPermaLink="false">https://www.wrir.org/show/wrirpresents/202612180900</guid>
       <itunes:author>WRIR-LP</itunes:author>
       <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/A519D531-2276-411E-95F8-748618F19B6E-600x600-1-100x100.jpeg"/>
+      <itunes:image href="https://www.wrir.org/wp-content/uploads/2018/11/A519D531-2276-411E-95F8-748618F19B6E-150x150.jpeg"/>
     </item>
     <item>
       <title>Life is a Mixtape / MIDI Mornings</title>
@@ -684,1591 +2295,6 @@
       <itunes:author>WRIR-LP</itunes:author>
       <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
       <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/lights2-150x150.jpg"/>
-    </item>
-    <item>
-      <title>Mercury Falls</title>
-      <link>https://vault.wrir.org/shows/202612162100.MercuryFalls.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612162100.MercuryFalls.mp3"
-        length="172603781"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 16 Dec 2026 21:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/mercury-falls/202612162100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/963770_553136201401933_1405451866_o-150x150.jpg"/>
-    </item>
-    <item>
-      <title>Midtown Swing</title>
-      <link>https://vault.wrir.org/shows/202612161900.MidtownSwing.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612161900.MidtownSwing.mp3"
-        length="172600631"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 16 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/midtown-swing/202612161900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2021/05/dj-150x150.jpg"/>
-    </item>
-    <item>
-      <title>The Lotus Land Show</title>
-      <link>https://vault.wrir.org/shows/202612161700.TheLotusLandShow.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612161700.TheLotusLandShow.mp3"
-        length="172602011"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 16 Dec 2026 17:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/the-lotus-land-show/202612161700</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/1488776_10151934059655988_256674067_n-0x70.jpg"/>
-    </item>
-    <item>
-      <title>Dream Girl Radio / EXT SRC</title>
-      <link>https://vault.wrir.org/shows/202612161500.DreamGirlRadioEXTSRC.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612161500.DreamGirlRadioEXTSRC.mp3"
-        length="172601991"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 16 Dec 2026 15:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/dream-girl-radio-ext-src-01/202612161500</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Left Field with Duncan (1st &amp;amp; 3rd) / RUMBLE PACK! (2nd &amp;amp; 4th)</title>
-      <link>https://vault.wrir.org/shows/202612161300.LeftFieldwithDuncan1st3rdRUMBLEPACK2nd4th.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612161300.LeftFieldwithDuncan1st3rdRUMBLEPACK2nd4th.mp3"
-        length="172602267"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 16 Dec 2026 13:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/left-field-with-duncan-rumble-pack/202612161300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>What Wakes Me Up/Moccasin Tracks</title>
-      <link>https://vault.wrir.org/shows/202612161200.WhatWakesMeUpMoccasinTracks.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612161200.WhatWakesMeUpMoccasinTracks.mp3"
-        length="86298905"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/what-wakes-me-up/202612161200</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>How 2 Human/Rising Up with Sonali</title>
-      <link>https://vault.wrir.org/shows/202612161100.How2HumanRisingUpwithSonali.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612161100.How2HumanRisingUpwithSonali.mp3"
-        length="86338459"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 16 Dec 2026 11:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/how-2-human/202612161100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Wednesday Breakfast Blend</title>
-      <link>https://vault.wrir.org/shows/202612160600.WednesdayBreakfastBlend.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612160600.WednesdayBreakfastBlend.mp3"
-        length="172608947"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/wednesday-morning-breakfast-blend/202612160600</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Encore Music and Local Talk Shows</title>
-      <link>https://vault.wrir.org/shows/202612160400.EncoreMusicandLocalTalkShows.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612160400.EncoreMusicandLocalTalkShows.mp3"
-        length="172603475"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 16 Dec 2026 04:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612160400</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
-    </item>
-    <item>
-      <title>FREQUENCY</title>
-      <link>https://vault.wrir.org/shows/202612160100.FREQUENCY.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612160100.FREQUENCY.mp3"
-        length="172575793"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 16 Dec 2026 01:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/frequency/202612160100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/Frequency_Promo_bw-150x150.png"/>
-    </item>
-    <item>
-      <title>Dog Germs / PND (punk’s not dead)</title>
-      <link>https://vault.wrir.org/shows/202612152300.DogGermsPNDpunksnotdead.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612152300.DogGermsPNDpunksnotdead.mp3"
-        length="172618797"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 15 Dec 2026 23:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/dog-germs/202612152300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/Dog-Germs_thumb-0x70.jpg"/>
-    </item>
-    <item>
-      <title>Kaleidoscope Soul / Interstellar Elevator</title>
-      <link>https://vault.wrir.org/shows/202612152100.KaleidoscopeSoulInterstellarElevator.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612152100.KaleidoscopeSoulInterstellarElevator.mp3"
-        length="172603377"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 15 Dec 2026 21:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/kaleidoscopic-soul/202612152100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Handful Of Brains</title>
-      <link>https://vault.wrir.org/shows/202612151900.HandfulOfBrains.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612151900.HandfulOfBrains.mp3"
-        length="172601001"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 15 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/handful-of-brains/202612151900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2019/03/handful-of-brains-150x150.jpg"/>
-    </item>
-    <item>
-      <title>Wide Ear Folk</title>
-      <link>https://vault.wrir.org/shows/202612151700.WideEarFolk.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612151700.WideEarFolk.mp3"
-        length="172579993"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 15 Dec 2026 17:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/wideearfolk-lifeisamixtape/202612151700</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/sIMG_0705-0x70.jpg"/>
-    </item>
-    <item>
-      <title>Sacred Grove (1st &amp;amp; 3rd) / Single Use (2nd &amp;amp; 4th)</title>
-      <link>https://vault.wrir.org/shows/202612151500.SacredGrove1st3rdSingleUse2nd4th.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612151500.SacredGrove1st3rdSingleUse2nd4th.mp3"
-        length="172601895"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 15 Dec 2026 15:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/sacredgrove-singleuse/202612151500</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Outer Focus (1st Tuesdays)</title>
-      <link>https://vault.wrir.org/shows/202612151300.OuterFocus1stTuesdays.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612151300.OuterFocus1stTuesdays.mp3"
-        length="172607657"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 15 Dec 2026 13:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/outerfocus/202612151300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2025/01/OUTER-FOCUS-150x150.png"/>
-    </item>
-    <item>
-      <title>A Grain of Sand</title>
-      <link>https://vault.wrir.org/shows/202612151230.AGrainofSand.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612151230.AGrainofSand.mp3"
-        length="43191857"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 15 Dec 2026 12:30:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/a-grain-of-sand/202612151230</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/11/IMG_3042-150x150.jpg"/>
-    </item>
-    <item>
-      <title>Mr. Dad’s Storytime</title>
-      <link>https://vault.wrir.org/shows/202612151100.MrDadsStorytime.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612151100.MrDadsStorytime.mp3"
-        length="48223441"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 15 Dec 2026 11:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/mr-dads-storytime/202612151100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2021/02/BA3F4396-AD2F-4D4D-925C-FB001DA5164D_4_5005_c-150x150.jpeg"/>
-    </item>
-    <item>
-      <title>With Good Reason</title>
-      <link>https://vault.wrir.org/shows/202612150900.WithGoodReason.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612150900.WithGoodReason.mp3"
-        length="86329691"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/with-good-reason/202612150900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2019/12/16E88038-B31C-448C-870A-F8E8430E7AB1-150x150.jpeg"/>
-    </item>
-    <item>
-      <title>Where The Bears Sing</title>
-      <link>https://vault.wrir.org/shows/202612150600.WhereTheBearsSing.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612150600.WhereTheBearsSing.mp3"
-        length="172593871"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/where-the-bears-sing/202612150600</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Encore Music and Local Talk Shows</title>
-      <link>https://vault.wrir.org/shows/202612150400.EncoreMusicandLocalTalkShows.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612150400.EncoreMusicandLocalTalkShows.mp3"
-        length="172603799"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 15 Dec 2026 04:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612150400</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
-    </item>
-    <item>
-      <title>Metal Box</title>
-      <link>https://vault.wrir.org/shows/202612150100.MetalBox.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612150100.MetalBox.mp3"
-        length="91895219"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 15 Dec 2026 01:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/metal-box/202612150100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Richmond Cryptoids</title>
-      <link>https://vault.wrir.org/shows/202612142300.RichmondCryptoids.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612142300.RichmondCryptoids.mp3"
-        length="161603941"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 14 Dec 2026 23:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/richmond-cryptoids/202612142300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2021/09/ZomboMeme-11042022123439-150x150.jpg"/>
-    </item>
-    <item>
-      <title>The Man in the Gray Flannel Suit / Soul II Soul</title>
-      <link>https://vault.wrir.org/shows/202612142100.TheManintheGrayFlannelSuitSoulIISoul.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612142100.TheManintheGrayFlannelSuitSoulIISoul.mp3"
-        length="172603871"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 14 Dec 2026 21:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/flannelsuit-nighttime/202612142100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/D07565CD-593F-4FAC-BB67-71CA19ABDCA7-150x150.jpeg"/>
-    </item>
-    <item>
-      <title>The Edge of Americana / Time Again Radio</title>
-      <link>https://vault.wrir.org/shows/202612141900.TheEdgeofAmericanaTimeAgainRadio.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612141900.TheEdgeofAmericanaTimeAgainRadio.mp3"
-        length="172603851"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 14 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/edgeofamericana-timeagainradio/202612141900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/sIMG_1364-0x70.jpg"/>
-    </item>
-    <item>
-      <title>French Kiss / With Love</title>
-      <link>https://vault.wrir.org/shows/202612141700.FrenchKissWithLove.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612141700.FrenchKissWithLove.mp3"
-        length="172579565"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/french-kiss/202612141700</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Richmond Counterculture / Shockoe Sessions</title>
-      <link>https://vault.wrir.org/shows/202612141500.RichmondCountercultureShockoeSessions.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612141500.RichmondCountercultureShockoeSessions.mp3"
-        length="172604745"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/richmond-counterculture/202612141500</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Best in Blues</title>
-      <link>https://vault.wrir.org/shows/202612141300.BestinBlues.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612141300.BestinBlues.mp3"
-        length="172603325"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 14 Dec 2026 13:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/the-best-in-blues/202612141300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2026/11/Best-in-Blues-modern-logo-100x54.jpg"/>
-    </item>
-    <item>
-      <title>Biscuits ‘n’ Groovy w/ Bee Gee</title>
-      <link>https://vault.wrir.org/shows/202612140600.BiscuitsnGroovywBeeGee.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612140600.BiscuitsnGroovywBeeGee.mp3"
-        length="172586649"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 14 Dec 2026 06:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/biscuits-n-groovy-w-bee-gee/202612140600</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2025/04/unnamed-1-150x150.jpg"/>
-    </item>
-    <item>
-      <title>Dawn Chorus</title>
-      <link>https://vault.wrir.org/shows/202612140400.DawnChorus.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612140400.DawnChorus.mp3"
-        length="172603429"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 14 Dec 2026 04:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/dawn-chorus/202612140400</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Encore Music and Local Talk Shows</title>
-      <link>https://vault.wrir.org/shows/202612140300.EncoreMusicandLocalTalkShows.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612140300.EncoreMusicandLocalTalkShows.mp3"
-        length="86332619"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 14 Dec 2026 03:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612140300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
-    </item>
-    <item>
-      <title>Global A Go-Go</title>
-      <link>https://vault.wrir.org/shows/202612140100.GlobalAGoGo.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612140100.GlobalAGoGo.mp3"
-        length="172602147"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 14 Dec 2026 01:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/global-a-go-go/202612140100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/Bill-at-Burkina-border-150x150.jpg"/>
-    </item>
-    <item>
-      <title>Just Cause / Double Dream</title>
-      <link>https://vault.wrir.org/shows/202612132300.JustCauseDoubleDream.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612132300.JustCauseDoubleDream.mp3"
-        length="172606657"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 13 Dec 2026 23:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/just-cause-double-dream/202612132300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>House of SWÉ (1st &amp;amp; 3rd) / Otherworlds (2nd &amp;amp; 4th)</title>
-      <link>https://vault.wrir.org/shows/202612132100.HouseofSWÉ1st3rdOtherworlds2nd4th.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612132100.HouseofSWÉ1st3rdOtherworlds2nd4th.mp3"
-        length="52428800"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 13 Dec 2026 21:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/house-of-swe-otherworlds/202612132100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>If Music Could Talk</title>
-      <link>https://vault.wrir.org/shows/202612131900.IfMusicCouldTalk.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612131900.IfMusicCouldTalk.mp3"
-        length="172579699"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 13 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/if-music-could-talk/202612131900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Turn of the Century</title>
-      <link>https://vault.wrir.org/shows/202612131700.TurnoftheCentury.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612131700.TurnoftheCentury.mp3"
-        length="172608009"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 13 Dec 2026 17:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/turn-of-the-century/202612131700</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2026/10/2-80x100.png"/>
-    </item>
-    <item>
-      <title>The Motherland Influence / The Other Black Music</title>
-      <link>https://vault.wrir.org/shows/202612131500.TheMotherlandInfluenceTheOtherBlackMusic.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612131500.TheMotherlandInfluenceTheOtherBlackMusic.mp3"
-        length="172605041"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/ambiance-congo-the-other-black-music/202612131500</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Stop the Madness Latino</title>
-      <link>https://vault.wrir.org/shows/202612131300.StoptheMadnessLatino.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612131300.StoptheMadnessLatino.mp3"
-        length="172601891"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 13 Dec 2026 13:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/stop-the-madness-latino/202612131300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2026/01/STM-PICTURE-768x682-1-100x89.png"/>
-    </item>
-    <item>
-      <title>The Sunday Morning Jazz Show</title>
-      <link>https://vault.wrir.org/shows/202612130900.TheSundayMorningJazzShow.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612130900.TheSundayMorningJazzShow.mp3"
-        length="345145295"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 13 Dec 2026 09:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/the-sunday-morning-jazz-show/202612130900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/WRIR-LP_2009-70x0.png"/>
-    </item>
-    <item>
-      <title>The Jagar Morning Show</title>
-      <link>https://vault.wrir.org/shows/202612130600.TheJagarMorningShow.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612130600.TheJagarMorningShow.mp3"
-        length="258859111"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 13 Dec 2026 06:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/jagar-morning-show/202612130600</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2019/03/IMG_5360-150x150.jpeg"/>
-    </item>
-    <item>
-      <title>Encore Music and Local Talk Shows</title>
-      <link>https://vault.wrir.org/shows/202612130300.EncoreMusicandLocalTalkShows.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612130300.EncoreMusicandLocalTalkShows.mp3"
-        length="258878385"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 13 Dec 2026 03:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612130300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
-    </item>
-    <item>
-      <title>Hip-Hop for the Rest of Us</title>
-      <link>https://vault.wrir.org/shows/202612130100.HipHopfortheRestofUs.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612130100.HipHopfortheRestofUs.mp3"
-        length="172604765"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 13 Dec 2026 01:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/hip-hop-for-the-rest-of-us/202612130100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/blaq-0x70.jpg"/>
-    </item>
-    <item>
-      <title>House Music Sessions</title>
-      <link>https://vault.wrir.org/shows/202612122300.HouseMusicSessions.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612122300.HouseMusicSessions.mp3"
-        length="172585339"
-        type="audio/mpeg"/>
-      <pubDate>Sat, 12 Dec 2026 23:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/house-music-sessions/202612122300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/Vince-Slay-150x150.jpg"/>
-    </item>
-    <item>
-      <title>FREQUENCY</title>
-      <link>https://vault.wrir.org/shows/202612122100.FREQUENCY.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612122100.FREQUENCY.mp3"
-        length="172608049"
-        type="audio/mpeg"/>
-      <pubDate>Sat, 12 Dec 2026 21:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/frequency/202612122100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/Frequency_Promo_bw-150x150.png"/>
-    </item>
-    <item>
-      <title>Panoramic / Club Unity</title>
-      <link>https://vault.wrir.org/shows/202612121900.PanoramicClubUnity.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612121900.PanoramicClubUnity.mp3"
-        length="172602099"
-        type="audio/mpeg"/>
-      <pubDate>Sat, 12 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/panoramic-clubunity/202612121900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2021/10/artworks-YSWRloCNAQYiywgK-NEPp9g-t500x500-100x100.jpg"/>
-    </item>
-    <item>
-      <title>River City Limits</title>
-      <link>https://vault.wrir.org/shows/202612121700.RiverCityLimits.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612121700.RiverCityLimits.mp3"
-        length="172609261"
-        type="audio/mpeg"/>
-      <pubDate>Sat, 12 Dec 2026 17:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/river-city-limits/202612121700</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/RCL3_thunb-0x70.jpg"/>
-    </item>
-    <item>
-      <title>End Of The Century</title>
-      <link>https://vault.wrir.org/shows/202612121500.EndOfTheCentury.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612121500.EndOfTheCentury.mp3"
-        length="172605041"
-        type="audio/mpeg"/>
-      <pubDate>Sat, 12 Dec 2026 15:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/end-of-the-century/202612121500</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2016/10/EotC-150x150.png"/>
-    </item>
-    <item>
-      <title>Cause and Effect</title>
-      <link>https://vault.wrir.org/shows/202612121300.CauseandEffect.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612121300.CauseandEffect.mp3"
-        length="172579981"
-        type="audio/mpeg"/>
-      <pubDate>Sat, 12 Dec 2026 13:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/cause-and-effect/202612121300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/Tim-C-and-E-smallPic-86x100.jpg"/>
-    </item>
-    <item>
-      <title>Paul’s Boutique / Alley Oop’s Nolde Oldies</title>
-      <link>https://vault.wrir.org/shows/202612121100.PaulsBoutiqueAlleyOopsNoldeOldies.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612121100.PaulsBoutiqueAlleyOopsNoldeOldies.mp3"
-        length="172600779"
-        type="audio/mpeg"/>
-      <pubDate>Sat, 12 Dec 2026 11:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/pauls-boutique-noldeoldies/202612121100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/Gisforgroovy-150x150.jpg"/>
-    </item>
-    <item>
-      <title>The British Breakfast</title>
-      <link>https://vault.wrir.org/shows/202612120900.TheBritishBreakfast.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612120900.TheBritishBreakfast.mp3"
-        length="172606541"
-        type="audio/mpeg"/>
-      <pubDate>Sat, 12 Dec 2026 09:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/the-british-breakfast/202612120900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/IMG_3450-150x150.jpeg"/>
-    </item>
-    <item>
-      <title>Clean House / Half Awake</title>
-      <link>https://vault.wrir.org/shows/202612120700.CleanHouseHalfAwake.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612120700.CleanHouseHalfAwake.mp3"
-        length="172603721"
-        type="audio/mpeg"/>
-      <pubDate>Sat, 12 Dec 2026 07:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/clean-house-half-awake/202612120700</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2022/11/8C6D3FDE-2A15-43B6-A658-848D48BA27DC-100x100.jpg"/>
-    </item>
-    <item>
-      <title>Encore Music and Local Talk Shows</title>
-      <link>https://vault.wrir.org/shows/202612120600.EncoreMusicandLocalTalkShows.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612120600.EncoreMusicandLocalTalkShows.mp3"
-        length="86328381"
-        type="audio/mpeg"/>
-      <pubDate>Sat, 12 Dec 2026 06:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612120600</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
-    </item>
-    <item>
-      <title>Live from the Audience</title>
-      <link>https://vault.wrir.org/shows/202612120300.LivefromtheAudience.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612120300.LivefromtheAudience.mp3"
-        length="258877429"
-        type="audio/mpeg"/>
-      <pubDate>Sat, 12 Dec 2026 03:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/live-from-the-audience/202612120300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2020/09/IMG_5107-150x150.jpeg"/>
-    </item>
-    <item>
-      <title>Encore Music and Local Talk Shows</title>
-      <link>https://vault.wrir.org/shows/202612120100.EncoreMusicandLocalTalkShows.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612120100.EncoreMusicandLocalTalkShows.mp3"
-        length="172606461"
-        type="audio/mpeg"/>
-      <pubDate>Sat, 12 Dec 2026 01:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612120100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
-    </item>
-    <item>
-      <title>The Lunar Orbit / Twilight Dispatch</title>
-      <link>https://vault.wrir.org/shows/202612112300.TheLunarOrbitTwilightDispatch.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612112300.TheLunarOrbitTwilightDispatch.mp3"
-        length="172598155"
-        type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 23:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/the-lunar-orbit-twilight-dispatch/202612112300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Guitar Inferno</title>
-      <link>https://vault.wrir.org/shows/202612112100.GuitarInferno.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612112100.GuitarInferno.mp3"
-        length="172606387"
-        type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 21:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/guitar-inferno/202612112100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2026/01/zzzz-768x433-1-100x56.jpg"/>
-    </item>
-    <item>
-      <title>Deutscher Jam</title>
-      <link>https://vault.wrir.org/shows/202612111900.DeutscherJam.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612111900.DeutscherJam.mp3"
-        length="172575545"
-        type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/deutscher-jam/202612111900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2020/07/german-flag1-150x150.png"/>
-    </item>
-    <item>
-      <title>Friday Clock Out / Commonwealth of Notions</title>
-      <link>https://vault.wrir.org/shows/202612111700.FridayClockOutCommonwealthofNotions.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612111700.FridayClockOutCommonwealthofNotions.mp3"
-        length="172607759"
-        type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 17:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/friday-clock-out-commonwealth-of-notions/202612111700</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>POP Goes The World! / What the Fontaine?!</title>
-      <link>https://vault.wrir.org/shows/202612111500.POPGoesTheWorldWhattheFontaine.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612111500.POPGoesTheWorldWhattheFontaine.mp3"
-        length="172604791"
-        type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 15:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/pop-goes-the-world/202612111500</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/pop_goes_the_world-0x70.jpg"/>
-    </item>
-    <item>
-      <title>Quality Time</title>
-      <link>https://vault.wrir.org/shows/202612111300.QualityTime.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612111300.QualityTime.mp3"
-        length="172603371"
-        type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 13:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/quality-time/202612111300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Bossa Brazil</title>
-      <link>https://vault.wrir.org/shows/202612111200.BossaBrazil.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612111200.BossaBrazil.mp3"
-        length="86325675"
-        type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/bossa-brazil/202612111200</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2026/02/Bossa-Brazil-450x450-1-100x100.png"/>
-    </item>
-    <item>
-      <title>SIFTER for the Ear</title>
-      <link>https://vault.wrir.org/shows/202612111130.SIFTERfortheEar.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612111130.SIFTERfortheEar.mp3"
-        length="43197509"
-        type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 11:30:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/sifter-for-the-ear/202612111130</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2022/03/SIFTER-for-the-ear-logo-1-150x150.jpg"/>
-    </item>
-    <item>
-      <title>Bumps N Banter</title>
-      <link>https://vault.wrir.org/shows/202612111100.BumpsNBanter.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612111100.BumpsNBanter.mp3"
-        length="43195865"
-        type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 11:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/bumps-n-banter/202612111100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/IMG_0967-150x150.jpg"/>
-    </item>
-    <item>
-      <title>This Way Out</title>
-      <link>https://vault.wrir.org/shows/202612111030.ThisWayOut.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612111030.ThisWayOut.mp3"
-        length="43197351"
-        type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 10:30:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/this-way-out/202612111030</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2016/05/This-Way-Out-150x150.jpg"/>
-    </item>
-    <item>
-      <title>WRIR Presents</title>
-      <link>https://vault.wrir.org/shows/202612111000.WRIRPresents.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612111000.WRIRPresents.mp3"
-        length="43194455"
-        type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 10:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/wrir-presents/202612111000</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/A519D531-2276-411E-95F8-748618F19B6E-600x600-1-100x100.jpeg"/>
-    </item>
-    <item>
-      <title>WRIR Presents</title>
-      <link>https://vault.wrir.org/shows/202612110900.WRIRPresents.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612110900.WRIRPresents.mp3"
-        length="86334375"
-        type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/wrir-presents/202612110900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/A519D531-2276-411E-95F8-748618F19B6E-600x600-1-100x100.jpeg"/>
-    </item>
-    <item>
-      <title>Life is a Mixtape / MIDI Mornings</title>
-      <link>https://vault.wrir.org/shows/202612110600.LifeisaMixtapeMIDIMornings.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612110600.LifeisaMixtapeMIDIMornings.mp3"
-        length="172586991"
-        type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/life-is-a-mixtape-midi-mornings/202612110600</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/IMG_0028-150x150.jpg"/>
-    </item>
-    <item>
-      <title>Unicorn Power</title>
-      <link>https://vault.wrir.org/shows/202612110300.UnicornPower.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612110300.UnicornPower.mp3"
-        length="258877213"
-        type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 03:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/unicorn-power/202612110300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2022/11/UP.WINTER-PROFILE-150x150.png"/>
-    </item>
-    <item>
-      <title>Neighborhood Wide Web</title>
-      <link>https://vault.wrir.org/shows/202612110100.NeighborhoodWideWeb.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612110100.NeighborhoodWideWeb.mp3"
-        length="172603593"
-        type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 01:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/neighborhood-wide-web/202612110100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2024/06/buelCool2-150x150.png"/>
-    </item>
-    <item>
-      <title>The Mix Room / Catch a Groove</title>
-      <link>https://vault.wrir.org/shows/202612102300.TheMixRoomCatchaGroove.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612102300.TheMixRoomCatchaGroove.mp3"
-        length="172604825"
-        type="audio/mpeg"/>
-      <pubDate>Thu, 10 Dec 2026 23:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/the-mix-room-catch-a-groove/202612102300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2024/02/IMG_7610-150x150.jpg"/>
-    </item>
-    <item>
-      <title>Sunrise Ocean Bender (1st, 3rd)/ Altered Circuitry: ReWired (2nd,4th) / Various (5th)</title>
-      <link>https://vault.wrir.org/shows/202612102100.SunriseOceanBender1st3rdAlteredCircuitryReWired2nd4thVarious5th.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612102100.SunriseOceanBender1st3rdAlteredCircuitryReWired2nd4thVarious5th.mp3"
-        length="172581017"
-        type="audio/mpeg"/>
-      <pubDate>Thu, 10 Dec 2026 21:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/sob-happy-house-altered-circuitry-rewired/202612102100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/SOB_500sq-150x150.png"/>
-    </item>
-    <item>
-      <title>Quantum Live Radio / Whatever I Want</title>
-      <link>https://vault.wrir.org/shows/202612101900.QuantumLiveRadioWhateverIWant.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612101900.QuantumLiveRadioWhateverIWant.mp3"
-        length="172600893"
-        type="audio/mpeg"/>
-      <pubDate>Thu, 10 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/quantum-live-radio-whatever-i-want/202612101900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>The Young Professional / Mid-Atlantic Jams</title>
-      <link>https://vault.wrir.org/shows/202612101700.TheYoungProfessionalMidAtlanticJams.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612101700.TheYoungProfessionalMidAtlanticJams.mp3"
-        length="172606655"
-        type="audio/mpeg"/>
-      <pubDate>Thu, 10 Dec 2026 17:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/the-young-professional-mid-atlantic-jams/202612101700</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Higher Consciousness</title>
-      <link>https://vault.wrir.org/shows/202612101500.HigherConsciousness.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612101500.HigherConsciousness.mp3"
-        length="172603835"
-        type="audio/mpeg"/>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/higher-consciousness/202612101500</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Alternative Milestones</title>
-      <link>https://vault.wrir.org/shows/202612101300.AlternativeMilestones.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612101300.AlternativeMilestones.mp3"
-        length="172605067"
-        type="audio/mpeg"/>
-      <pubDate>Thu, 10 Dec 2026 13:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/alternative-milestones/202612101300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2024/06/AlternativeMilestonesLogo-150x150.png"/>
-    </item>
-    <item>
-      <title>Women &amp;amp; Politics</title>
-      <link>https://vault.wrir.org/shows/202612101200.WomenPolitics.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612101200.WomenPolitics.mp3"
-        length="86324093"
-        type="audio/mpeg"/>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/women-and-politics/202612101200</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2020/05/38437946_1885840838413640_6615214955509579776_o-150x150.jpg"/>
-    </item>
-    <item>
-      <title>Richmond Business Babes</title>
-      <link>https://vault.wrir.org/shows/202612101100.RichmondBusinessBabes.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612101100.RichmondBusinessBabes.mp3"
-        length="86334361"
-        type="audio/mpeg"/>
-      <pubDate>Thu, 10 Dec 2026 11:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/richmond-biz-babes/202612101100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Embrace Matters of Richmond</title>
-      <link>https://vault.wrir.org/shows/202612101000.EmbraceMattersofRichmond.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612101000.EmbraceMattersofRichmond.mp3"
-        length="84257193"
-        type="audio/mpeg"/>
-      <pubDate>Thu, 10 Dec 2026 10:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/embracing-matters-of-richmond/202612101000</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Breakfast Blend w/ Galaxy Girl &amp;amp; Friends</title>
-      <link>https://vault.wrir.org/shows/202612100600.BreakfastBlendwGalaxyGirlFriends.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612100600.BreakfastBlendwGalaxyGirlFriends.mp3"
-        length="172594013"
-        type="audio/mpeg"/>
-      <pubDate>Thu, 10 Dec 2026 06:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/breakfast-blend-w-galaxy-girl/202612100600</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2025/05/BreakfastBlendCerealPic-150x150.jpg"/>
-    </item>
-    <item>
-      <title>Encore Music and Local Talk Shows</title>
-      <link>https://vault.wrir.org/shows/202612100400.EncoreMusicandLocalTalkShows.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612100400.EncoreMusicandLocalTalkShows.mp3"
-        length="172605193"
-        type="audio/mpeg"/>
-      <pubDate>Thu, 10 Dec 2026 04:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612100400</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
-    </item>
-    <item>
-      <title>A Drone’s Life</title>
-      <link>https://vault.wrir.org/shows/202612100100.ADronesLife.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612100100.ADronesLife.mp3"
-        length="172576993"
-        type="audio/mpeg"/>
-      <pubDate>Thu, 10 Dec 2026 01:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/a-drones-life/202612100100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2022/11/download-11-150x150.jpg"/>
-    </item>
-    <item>
-      <title>The Church of the Ecstatic</title>
-      <link>https://vault.wrir.org/shows/202612092300.TheChurchoftheEcstatic.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612092300.TheChurchoftheEcstatic.mp3"
-        length="172621579"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 09 Dec 2026 23:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/the-church-of-the-ecstatic/202612092300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/lights2-150x150.jpg"/>
-    </item>
-    <item>
-      <title>Mercury Falls</title>
-      <link>https://vault.wrir.org/shows/202612092100.MercuryFalls.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612092100.MercuryFalls.mp3"
-        length="172578319"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 09 Dec 2026 21:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/mercury-falls/202612092100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/963770_553136201401933_1405451866_o-150x150.jpg"/>
-    </item>
-    <item>
-      <title>Midtown Swing</title>
-      <link>https://vault.wrir.org/shows/202612091900.MidtownSwing.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612091900.MidtownSwing.mp3"
-        length="172602247"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 09 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/midtown-swing/202612091900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2021/05/dj-150x150.jpg"/>
-    </item>
-    <item>
-      <title>The Lotus Land Show</title>
-      <link>https://vault.wrir.org/shows/202612091700.TheLotusLandShow.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612091700.TheLotusLandShow.mp3"
-        length="172607861"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 09 Dec 2026 17:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/the-lotus-land-show/202612091700</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/1488776_10151934059655988_256674067_n-0x70.jpg"/>
-    </item>
-    <item>
-      <title>Dream Girl Radio / EXT SRC</title>
-      <link>https://vault.wrir.org/shows/202612091500.DreamGirlRadioEXTSRC.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612091500.DreamGirlRadioEXTSRC.mp3"
-        length="172605041"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/dream-girl-radio-ext-src-01/202612091500</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Left Field with Duncan (1st &amp;amp; 3rd) / RUMBLE PACK! (2nd &amp;amp; 4th)</title>
-      <link>https://vault.wrir.org/shows/202612091300.LeftFieldwithDuncan1st3rdRUMBLEPACK2nd4th.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612091300.LeftFieldwithDuncan1st3rdRUMBLEPACK2nd4th.mp3"
-        length="172578581"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 09 Dec 2026 13:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/left-field-with-duncan-rumble-pack/202612091300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>What Wakes Me Up/Moccasin Tracks</title>
-      <link>https://vault.wrir.org/shows/202612091200.WhatWakesMeUpMoccasinTracks.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612091200.WhatWakesMeUpMoccasinTracks.mp3"
-        length="86337057"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/what-wakes-me-up/202612091200</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>How 2 Human/Rising Up with Sonali</title>
-      <link>https://vault.wrir.org/shows/202612091100.How2HumanRisingUpwithSonali.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612091100.How2HumanRisingUpwithSonali.mp3"
-        length="86335829"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 09 Dec 2026 11:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/how-2-human/202612091100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Wednesday Breakfast Blend</title>
-      <link>https://vault.wrir.org/shows/202612090600.WednesdayBreakfastBlend.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612090600.WednesdayBreakfastBlend.mp3"
-        length="172607831"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/wednesday-morning-breakfast-blend/202612090600</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Encore Music and Local Talk Shows</title>
-      <link>https://vault.wrir.org/shows/202612090400.EncoreMusicandLocalTalkShows.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612090400.EncoreMusicandLocalTalkShows.mp3"
-        length="172578093"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 09 Dec 2026 04:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612090400</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
-    </item>
-    <item>
-      <title>FREQUENCY</title>
-      <link>https://vault.wrir.org/shows/202612090100.FREQUENCY.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612090100.FREQUENCY.mp3"
-        length="172603593"
-        type="audio/mpeg"/>
-      <pubDate>Wed, 09 Dec 2026 01:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/frequency/202612090100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/Frequency_Promo_bw-150x150.png"/>
-    </item>
-    <item>
-      <title>Dog Germs / PND (punk’s not dead)</title>
-      <link>https://vault.wrir.org/shows/202612082300.DogGermsPNDpunksnotdead.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612082300.DogGermsPNDpunksnotdead.mp3"
-        length="172614989"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 08 Dec 2026 23:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/dog-germs/202612082300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/Dog-Germs_thumb-0x70.jpg"/>
-    </item>
-    <item>
-      <title>Kaleidoscope Soul / Interstellar Elevator</title>
-      <link>https://vault.wrir.org/shows/202612082100.KaleidoscopeSoulInterstellarElevator.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612082100.KaleidoscopeSoulInterstellarElevator.mp3"
-        length="172576999"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 08 Dec 2026 21:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/kaleidoscopic-soul/202612082100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Handful Of Brains</title>
-      <link>https://vault.wrir.org/shows/202612081900.HandfulOfBrains.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612081900.HandfulOfBrains.mp3"
-        length="172604979"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 08 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/handful-of-brains/202612081900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2019/03/handful-of-brains-150x150.jpg"/>
-    </item>
-    <item>
-      <title>Wide Ear Folk</title>
-      <link>https://vault.wrir.org/shows/202612081700.WideEarFolk.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612081700.WideEarFolk.mp3"
-        length="150551765"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/wideearfolk-lifeisamixtape/202612081700</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/sIMG_0705-0x70.jpg"/>
-    </item>
-    <item>
-      <title>Sacred Grove (1st &amp;amp; 3rd) / Single Use (2nd &amp;amp; 4th)</title>
-      <link>https://vault.wrir.org/shows/202612081500.SacredGrove1st3rdSingleUse2nd4th.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612081500.SacredGrove1st3rdSingleUse2nd4th.mp3"
-        length="172603647"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/sacredgrove-singleuse/202612081500</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Outer Focus (1st Tuesdays)</title>
-      <link>https://vault.wrir.org/shows/202612081300.OuterFocus1stTuesdays.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612081300.OuterFocus1stTuesdays.mp3"
-        length="172606131"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 08 Dec 2026 13:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/outerfocus/202612081300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2025/01/OUTER-FOCUS-150x150.png"/>
-    </item>
-    <item>
-      <title>A Grain of Sand</title>
-      <link>https://vault.wrir.org/shows/202612081230.AGrainofSand.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612081230.AGrainofSand.mp3"
-        length="43189079"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 08 Dec 2026 12:30:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/a-grain-of-sand/202612081230</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/11/IMG_3042-150x150.jpg"/>
-    </item>
-    <item>
-      <title>Mr. Dad’s Storytime</title>
-      <link>https://vault.wrir.org/shows/202612081100.MrDadsStorytime.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612081100.MrDadsStorytime.mp3"
-        length="86329973"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 08 Dec 2026 11:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/mr-dads-storytime/202612081100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2021/02/BA3F4396-AD2F-4D4D-925C-FB001DA5164D_4_5005_c-150x150.jpeg"/>
-    </item>
-    <item>
-      <title>With Good Reason</title>
-      <link>https://vault.wrir.org/shows/202612080900.WithGoodReason.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612080900.WithGoodReason.mp3"
-        length="86332457"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 08 Dec 2026 09:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/with-good-reason/202612080900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2019/12/16E88038-B31C-448C-870A-F8E8430E7AB1-150x150.jpeg"/>
-    </item>
-    <item>
-      <title>Where The Bears Sing</title>
-      <link>https://vault.wrir.org/shows/202612080600.WhereTheBearsSing.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612080600.WhereTheBearsSing.mp3"
-        length="172574431"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/where-the-bears-sing/202612080600</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Encore Music and Local Talk Shows</title>
-      <link>https://vault.wrir.org/shows/202612080400.EncoreMusicandLocalTalkShows.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612080400.EncoreMusicandLocalTalkShows.mp3"
-        length="172606315"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 08 Dec 2026 04:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612080400</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
-    </item>
-    <item>
-      <title>Metal Box</title>
-      <link>https://vault.wrir.org/shows/202612080100.MetalBox.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612080100.MetalBox.mp3"
-        length="172605215"
-        type="audio/mpeg"/>
-      <pubDate>Tue, 08 Dec 2026 01:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/metal-box/202612080100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Richmond Cryptoids</title>
-      <link>https://vault.wrir.org/shows/202612072300.RichmondCryptoids.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612072300.RichmondCryptoids.mp3"
-        length="172610681"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 07 Dec 2026 23:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/richmond-cryptoids/202612072300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2021/09/ZomboMeme-11042022123439-150x150.jpg"/>
-    </item>
-    <item>
-      <title>The Man in the Gray Flannel Suit / Soul II Soul</title>
-      <link>https://vault.wrir.org/shows/202612072100.TheManintheGrayFlannelSuitSoulIISoul.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612072100.TheManintheGrayFlannelSuitSoulIISoul.mp3"
-        length="172581273"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 07 Dec 2026 21:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/flannelsuit-nighttime/202612072100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/D07565CD-593F-4FAC-BB67-71CA19ABDCA7-150x150.jpeg"/>
-    </item>
-    <item>
-      <title>The Edge of Americana / Time Again Radio</title>
-      <link>https://vault.wrir.org/shows/202612071900.TheEdgeofAmericanaTimeAgainRadio.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612071900.TheEdgeofAmericanaTimeAgainRadio.mp3"
-        length="172600671"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 07 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/edgeofamericana-timeagainradio/202612071900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/sIMG_1364-0x70.jpg"/>
-    </item>
-    <item>
-      <title>French Kiss / With Love</title>
-      <link>https://vault.wrir.org/shows/202612071700.FrenchKissWithLove.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612071700.FrenchKissWithLove.mp3"
-        length="172612067"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 07 Dec 2026 17:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/french-kiss/202612071700</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Richmond Counterculture / Shockoe Sessions</title>
-      <link>https://vault.wrir.org/shows/202612071500.RichmondCountercultureShockoeSessions.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612071500.RichmondCountercultureShockoeSessions.mp3"
-        length="172603795"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/richmond-counterculture/202612071500</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Best in Blues</title>
-      <link>https://vault.wrir.org/shows/202612071300.BestinBlues.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612071300.BestinBlues.mp3"
-        length="172603775"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 07 Dec 2026 13:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/the-best-in-blues/202612071300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2026/11/Best-in-Blues-modern-logo-100x54.jpg"/>
-    </item>
-    <item>
-      <title>Biscuits ‘n’ Groovy w/ Bee Gee</title>
-      <link>https://vault.wrir.org/shows/202612070600.BiscuitsnGroovywBeeGee.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612070600.BiscuitsnGroovywBeeGee.mp3"
-        length="172610751"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/biscuits-n-groovy-w-bee-gee/202612070600</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2025/04/unnamed-1-150x150.jpg"/>
-    </item>
-    <item>
-      <title>Dawn Chorus</title>
-      <link>https://vault.wrir.org/shows/202612070400.DawnChorus.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612070400.DawnChorus.mp3"
-        length="172605131"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 07 Dec 2026 04:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/dawn-chorus/202612070400</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Encore Music and Local Talk Shows</title>
-      <link>https://vault.wrir.org/shows/202612070300.EncoreMusicandLocalTalkShows.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612070300.EncoreMusicandLocalTalkShows.mp3"
-        length="86309133"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 07 Dec 2026 03:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612070300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
-    </item>
-    <item>
-      <title>Global A Go-Go</title>
-      <link>https://vault.wrir.org/shows/202612070100.GlobalAGoGo.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612070100.GlobalAGoGo.mp3"
-        length="172606365"
-        type="audio/mpeg"/>
-      <pubDate>Mon, 07 Dec 2026 01:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/global-a-go-go/202612070100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/Bill-at-Burkina-border-150x150.jpg"/>
-    </item>
-    <item>
-      <title>Just Cause / Double Dream</title>
-      <link>https://vault.wrir.org/shows/202612062300.JustCauseDoubleDream.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612062300.JustCauseDoubleDream.mp3"
-        length="172601041"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 06 Dec 2026 23:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/just-cause-double-dream/202612062300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>House of SWÉ (1st &amp;amp; 3rd) / Otherworlds (2nd &amp;amp; 4th)</title>
-      <link>https://vault.wrir.org/shows/202612062100.HouseofSWÉ1st3rdOtherworlds2nd4th.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612062100.HouseofSWÉ1st3rdOtherworlds2nd4th.mp3"
-        length="52428800"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 06 Dec 2026 21:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/house-of-swe-otherworlds/202612062100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>If Music Could Talk</title>
-      <link>https://vault.wrir.org/shows/202612061900.IfMusicCouldTalk.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612061900.IfMusicCouldTalk.mp3"
-        length="172599567"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 06 Dec 2026 19:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/if-music-could-talk/202612061900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Turn of the Century</title>
-      <link>https://vault.wrir.org/shows/202612061700.TurnoftheCentury.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612061700.TurnoftheCentury.mp3"
-        length="172606103"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 06 Dec 2026 17:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/turn-of-the-century/202612061700</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2026/10/2-80x100.png"/>
-    </item>
-    <item>
-      <title>The Motherland Influence / The Other Black Music</title>
-      <link>https://vault.wrir.org/shows/202612061500.TheMotherlandInfluenceTheOtherBlackMusic.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612061500.TheMotherlandInfluenceTheOtherBlackMusic.mp3"
-        length="172601883"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 06 Dec 2026 15:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/ambiance-congo-the-other-black-music/202612061500</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-    </item>
-    <item>
-      <title>Stop the Madness Latino</title>
-      <link>https://vault.wrir.org/shows/202612061300.StoptheMadnessLatino.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612061300.StoptheMadnessLatino.mp3"
-        length="172603263"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 06 Dec 2026 13:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/stop-the-madness-latino/202612061300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2026/01/STM-PICTURE-768x682-1-100x89.png"/>
-    </item>
-    <item>
-      <title>The Sunday Morning Jazz Show</title>
-      <link>https://vault.wrir.org/shows/202612060900.TheSundayMorningJazzShow.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612060900.TheSundayMorningJazzShow.mp3"
-        length="332960673"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/the-sunday-morning-jazz-show/202612060900</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/WRIR-LP_2009-70x0.png"/>
-    </item>
-    <item>
-      <title>The Jagar Morning Show</title>
-      <link>https://vault.wrir.org/shows/202612060600.TheJagarMorningShow.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612060600.TheJagarMorningShow.mp3"
-        length="258867453"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 06 Dec 2026 06:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/jagar-morning-show/202612060600</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2019/03/IMG_5360-150x150.jpeg"/>
-    </item>
-    <item>
-      <title>Encore Music and Local Talk Shows</title>
-      <link>https://vault.wrir.org/shows/202612060300.EncoreMusicandLocalTalkShows.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612060300.EncoreMusicandLocalTalkShows.mp3"
-        length="258875823"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 06 Dec 2026 03:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/encore-music-and-local-talk-shows/202612060300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/05/76rwAbsAI7sARbsAZ7sAibsAq7sAzbsA77sBAbsRI7sRRbsRZ7sRibsRq7sRzbsR77sSAbsiI7siQrsAEBADs-150x150.gif"/>
-    </item>
-    <item>
-      <title>Hip-Hop for the Rest of Us</title>
-      <link>https://vault.wrir.org/shows/202612060100.HipHopfortheRestofUs.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612060100.HipHopfortheRestofUs.mp3"
-        length="172605003"
-        type="audio/mpeg"/>
-      <pubDate>Sun, 06 Dec 2026 01:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/hip-hop-for-the-rest-of-us/202612060100</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/07/blaq-0x70.jpg"/>
-    </item>
-    <item>
-      <title>House Music Sessions</title>
-      <link>https://vault.wrir.org/shows/202612052300.HouseMusicSessions.mp3</link>
-      <description>Broadcast archive recorded live on WRIR 97.3 FM.</description>
-      <enclosure url="https://vault.wrir.org/shows/202612052300.HouseMusicSessions.mp3"
-        length="172578065"
-        type="audio/mpeg"/>
-      <pubDate>Sat, 05 Dec 2026 23:00:00 -0500</pubDate>
-      <guid isPermaLink="false">https://www.wrir.org/show/house-music-sessions/202612052300</guid>
-      <itunes:author>WRIR-LP</itunes:author>
-      <itunes:summary>Broadcast archive recorded live on WRIR 97.3 FM.</itunes:summary>
-      <itunes:image href="https://www.wrir.org/wp-content/uploads/2015/10/Vince-Slay-150x150.jpg"/>
     </item>
     <itunes:category text="Music"/>
     <itunes:image href="https://www.wrir.org/wp-content/uploads/2026/05/WRIR-logo_tagline_black_red1.jpg"/>
